@@ -115,9 +115,17 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 #ov:has(.lv){padding:0;overflow:hidden;background:#0d080966}#ov>div:has(.lv){max-width:none;width:100%;height:100%;margin:0!important;place-items:center}.menu #cj,.menu #paws,.menu #cnd,.menu #lt{display:none}.lv{position:relative;width:100vw;height:min(100vh,68vw);height:min(100dvh,68vw);background:url(img/ui_grimorio.webp) 0 0/100% 100%;color:#1d1916;font-size:min(1.95vw,3.45vh);line-height:1.28;text-align:left}.lv>div{position:absolute;box-sizing:border-box;top:10.5%;height:75%;display:flex;flex-direction:column;justify-content:space-evenly}.lv .e{left:5.2%;width:38.6%;padding:0 2.6%;align-items:center;text-align:center}.lv .d{left:56.2%;width:38.6%;padding:0 2.4%}
 #ov .lv h1{font:700 4.5em/.85 var(--g);text-shadow:none;color:#94372f;margin:0}.lv p{margin:0;text-wrap:pretty;text-align:left}.lv .cap::first-letter{float:left;font:700 3.05em/.76 var(--g);color:#94372f;padding:.05em .07em 0 0}
 #ov .lv h2{font:700 1.7em/1 var(--g);margin:0;text-align:center;color:#94372f}.su .d button{display:flex;align-items:baseline;gap:.35em;width:100%;padding:.2em .1em;min-height:0;font:700 1.62em/1 var(--g);color:#1d1916;text-align:left}.su .d button::after{content:attr(data-p);order:3;font:700 .72em/1 Alegreya,serif;min-width:1.5em;text-align:right}.su .d button i{flex:1;border-bottom:2px dotted #6f5138;transform:translateY(-.12em)}.su .d button:hover,.su .d button:focus-visible{color:#94372f}.su .d button:hover i,.su .d button:focus-visible i{border-bottom-style:solid;border-color:#94372f}
-.jg{display:grid;justify-items:center;gap:.4em}.jg b{font:700 1.15em/1 var(--g)}.jg .seg{display:flex;gap:.42em;border:0;background:none;box-shadow:none;overflow:visible;border-radius:0}.jg .seg button{width:2.35em;height:2.35em;font-size:1em;min-width:0;min-height:0;padding:0;border:0;border-radius:50%;background-size:cover;background-position:50% 0;box-shadow:0 0 0 2px #1d1916}.jg .seg button.no{filter:grayscale(1) contrast(.6) brightness(1.1);opacity:.5}.jg .seg button.no:hover{opacity:.7}
+.gvm{width:58%;aspect-ratio:1.18;border:3px solid #1d1916;outline:1.5px solid #1d1916;outline-offset:4px;background-size:143% auto;background-position:50% 21%}.jg{display:grid;justify-items:center;gap:.4em}.jg b{font:700 1.15em/1 var(--g)}.jg .seg{display:flex;gap:.42em;border:0;background:none;box-shadow:none;overflow:visible;border-radius:0}.jg .seg button{width:2.35em;height:2.35em;font-size:1em;min-width:0;min-height:0;padding:0;border:0;border-radius:50%;background-size:cover;background-position:50% 0;box-shadow:0 0 0 2px #1d1916}.jg .seg button.no{filter:grayscale(1) contrast(.6) brightness(1.1);opacity:.5}.jg .seg button.no:hover{opacity:.7}
 @media(max-aspect-ratio:85/100){.lv{height:100vh;height:100dvh;background-image:url(img/ui_grimorio2.webp);font-size:min(4.35vw,2.35vh);line-height:1.22}.lv>div{position:static;width:auto!important;height:auto}.lv .e,.lv .d{padding:0;gap:1em}.lv{box-sizing:border-box;padding:6vh 12.5vw 9.5vh 15.5vw;display:flex;flex-direction:column;justify-content:space-between}.su h2{display:none}.lv .d{gap:0!important;flex:1;padding-top:.7em!important}.lv p{text-wrap:wrap}.su .d button{padding:.27em 0;font-size:1.55em}#ov .lv h1{font-size:4.3em}.jg .seg button{width:2.3em;height:2.3em}}
 @media(min-aspect-ratio:62/100) and (max-aspect-ratio:85/100){.lv{background-image:url(img/ui_grimorio3.webp)}}
+.est{display:grid;grid-template-columns:repeat(3,1fr);gap:0 5%;align-items:end;padding:1.3em 1.5% 0;border-bottom:.3em solid #1d1916}.in .est button{position:relative;min-height:0;padding:0;display:block;transition:transform .22s cubic-bezier(.3,1.5,.5,1)}.est img{display:block;width:100%;aspect-ratio:420/596;border:2.5px solid #1d1916;border-bottom:0;border-radius:2px 5px 0 0;box-shadow:3px 0 0 #e9dfc6,5.5px 0 0 #1d1916}.est .em img{filter:grayscale(.45) contrast(.85);opacity:.6}.est .vai{transform:translateY(-.75em)}.est .vai img{border-bottom:2.5px solid #1d1916;border-radius:2px 5px 5px 2px}.est .vai::after{content:"";position:absolute;right:14%;top:100%;width:.8em;height:1.9em;background:#94372f;box-shadow:inset 2px 0 0 #1d1916,inset -2px 0 0 #1d1916;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}.est button:not(.em):not(.vai):hover{transform:translateY(-.35em)}.est button:focus-visible img{outline:3px solid #94372f;outline-offset:2px}.xd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.3em}.xd h3{font:700 1.6em/1 var(--g);color:#94372f;margin:0}.xd p{text-align:center;max-width:19em;text-wrap:balance}.xb{display:flex;gap:1.6em;margin-top:.25em}.in .xb button{font:700 1.2em/1 var(--g);min-height:0;padding:.35em .1em;color:#5a4032;white-space:nowrap}.in .xb .us{color:#94372f}.nvp .d{gap:.5em}.nvp .jg{margin-top:.5em}.nvp .jg .seg button{width:2.5em;height:2.5em}
+@media(min-width:700px) and (min-aspect-ratio:3/2){.est{padding:.8em 9% 0}.xd{gap:.15em;padding-top:.3em}.xd h3{font-size:1.35em}}
+.in .cq{text-align:center;font:700 1.05em/1.1 var(--g);color:#5a4032}.in .xp{--c:3.7em;gap:.3em}@media(min-width:700px) and (min-aspect-ratio:3/2){.in .xp{--c:2.95em;gap:.15em}.in .xp .ln h3{margin:0}.nvp .d{gap:.35em}}.in .xp .ln h3{font-size:1.15em;color:#94372f}.nvp .d .xb{justify-content:space-between;margin:0}.xb i{font-style:italic;color:#5a4032}
+.nvp .eb{border:0;padding-top:0;padding-bottom:0;margin-top:-.4em}@media(max-aspect-ratio:85/100){.nvp .eb{margin-top:0}}.eb i{font:italic .9em/1.2 var(--t,inherit);font-family:inherit;color:#5a4032;text-align:center}.in .est button[disabled]{cursor:default;opacity:1;filter:none}
+.gt.g8{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto;gap:.2em .6em;align-content:start}#ov .g8 .q{display:grid;grid-template-columns:2.85em minmax(0,1fr);grid-template-rows:auto 1fr;gap:0 .5em;align-items:start}.g8 .q u{grid-row:1/3;width:2.85em;height:2.6em;margin:3px 0 0;background-size:155% auto}.g8 .q i{font-size:.74em}.g8 .q b{font-size:.84em;margin-top:.1em}.g8 .q b.lo{font-size:.71em;line-height:1.18}.g8 .q span{font-size:.61em;line-height:1.13;margin-top:.15em}.g8 .nv u::after,.lx::before{content:"";background:#94372f;clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%)}.g8 .nv u::after{position:absolute;right:.3em;top:0;width:.6em;height:1.25em}.lx{font-style:normal;color:#5a4032;display:inline-flex;align-items:center;gap:.45em}.lx::before{width:.6em;height:1.1em}.in .nm button.nv:not([aria-current=true]){color:#94372f}
+@media(max-aspect-ratio:85/100){.in.bt.mt .gr{width:min(48%,17vh)}.in.bt.mt .nm{font-size:.98em;gap:0 .5em}#ov .in.mt .be h2{font-size:1.6em}.in.mt .be p{min-height:3.7em}}
+/* a intenção é uma carta de verdade, que vira na mesa */
+#ov.int{background:radial-gradient(circle at 50% 42%,#0d080999,#0d0809f2 72%)}.itc{display:grid;justify-items:center;gap:16px;text-align:center;color:#f3e8d2}#ov .itc h2{color:#f3e8d2;font-size:clamp(30px,5vh,44px);line-height:1;margin:0;text-shadow:0 2px 8px #000}.itc p{font:500 19px/1.3 Alegreya,serif;max-width:25em;margin:0;text-wrap:balance;text-shadow:0 1px 5px #000}.itc p b{color:#e6c57e}.vira{position:relative;width:min(330px,74vw,38vh);aspect-ratio:238/333;perspective:1400px}.vira>div{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}#ov .vira .full{width:100%}.vf img{width:100%;height:100%;display:block;border-radius:8px;border:2px solid #0d0809;box-shadow:0 14px 34px #000c}.vf{transform:rotateY(180deg)}.vira:not(.ja) .vd{animation:vd .75s .55s cubic-bezier(.4,0,.2,1) both}.vira:not(.ja) .vf{animation:vf .75s .55s cubic-bezier(.4,0,.2,1) both}.vira:not(.ja){animation:chega .5s cubic-bezier(.2,.9,.3,1) both}.itc:has(.vira:not(.ja)) p,.itc:has(.vira:not(.ja)) .btn{animation:surge .4s 1.25s both}@keyframes vd{from{transform:rotateY(-180deg)}to{transform:rotateY(0)}}@keyframes vf{from{transform:rotateY(0)}to{transform:rotateY(180deg)}}@keyframes chega{from{transform:translateY(46vh) rotate(-14deg) scale(.5);opacity:0}}@keyframes surge{from{opacity:0;transform:translateY(8px)}}@media(prefers-reduced-motion:reduce){.vira,.vira>div,.itc p,.itc .btn{animation:none!important}}
 /* treino: um turno guiado */
 #tuh{position:fixed;z-index:60;border:3px solid #d9b36a;border-radius:10px;box-shadow:0 0 0 200vmax #0a0607b8;pointer-events:none;transition:left .3s,top .3s,width .3s,height .3s}#tuh.no{border-color:#0000;box-shadow:none}#tuc{position:fixed;inset:0;z-index:61;cursor:pointer}#tu{position:fixed;z-index:62;width:min(420px,94vw);box-sizing:border-box;border:28px solid #0000;border-image:url(img/ui_folha.webp) 50 fill/32px stretch;padding:0 4px;color:#1d1916;text-align:center;pointer-events:none;filter:drop-shadow(0 8px 14px #000b);font:700 19px/1.24 Alegreya,serif;text-wrap:balance}#tu b{color:#94372f}#tu .r{display:flex;justify-content:space-between;align-items:center;margin-top:7px;font:700 18px/1 var(--g);color:#5a4032}#tu .r button{pointer-events:auto;font:inherit;color:#94372f;padding:8px 4px;margin:-8px 0}#tu .r span:last-child{color:#94372f}@media(prefers-reduced-motion:reduce){#tuh{transition:none}}
 /* paginas de dentro do livro: manual, bestiario, som, historico */
@@ -134,10 +142,10 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .in .rg{display:flex;align-items:baseline;gap:.9em;font:700 1.25em/1 var(--g)}.in .rg label{font-size:.88em;flex:1}.in .rg .seg{border:0;background:none;gap:.15em;border-radius:0}.in .rg .seg button{min-width:0;min-height:0;padding:.3em .42em;font:inherit;color:#1d1916;background:none!important}.in .rg .seg [aria-pressed=true]{color:#94372f!important;text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.25em}
 .in .vg{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:.6em 1em;align-content:space-evenly}.in .vg>div{display:grid;grid-template-columns:3em 1fr;column-gap:.7em;align-items:center}.in .vg .rs{width:3em;height:3em;grid-row:span 2}.in .vg b{font:700 1.3em/1 var(--g);color:#1d1916;align-self:end}.in .vg small{align-self:start;color:#5a4032;font-size:.85em}.in .vg .vz{opacity:.45}
 .in .fi .ln{--c:4.6em}.in .fi.m6 .ln{--c:3.2em}.in .fi .ln strong{float:right;font:700 1.7em/1.2 var(--g);color:#94372f}.in .fo button{white-space:nowrap}.in .fi .ln h3 i{color:#94372f;font-style:normal}.in .fi .ln.w u{outline:4px solid #94372f}.in .fi .ln.w h3{color:#94372f}.in .pla{display:flex;flex-wrap:wrap;gap:.3em 1.2em;background:none;padding:0;box-shadow:none;font:700 1.05em/1.2 var(--g)}.in .pla>div{display:flex;gap:.4em;align-items:center;background:none;padding:0;box-shadow:none;width:auto;color:#1d1916}.in .pla .rs{width:1.7em;height:1.7em}.in .pla strong{color:#94372f}.in .pla b{color:inherit}.in .pla .cp{border:0;padding:0;color:#94372f}.in .camp{font:700 1.4em/1 var(--g);color:#94372f}
-.lv.in .d>*,.du .e>.gt,.du .e>.ls{animation:pagi .28s ease-out}.lv.du .cp{animation:none}.gt{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:8.55em;align-content:start;gap:.1em .5em;padding-top:.45em}#ov .q{width:100%;min-height:0;padding:0;background:none;color:#1d1916;display:flex;flex-direction:column;align-items:flex-start;text-align:left;justify-content:flex-start}.q u{position:relative;text-decoration:none;display:block;width:5em;height:3.5em;box-sizing:border-box;flex:none;border:2px solid #1d1916;outline:1px solid #1d1916;outline-offset:2px;background-size:143% auto;background-position:50% 21%;margin:3px 0 .3em}.q b{white-space:nowrap;letter-spacing:-.01em;font:700 .8em/1 var(--g);color:#94372f}.q span{font:500 .6em/1.17 Alegreya,serif;margin-top:.3em;text-wrap:pretty}.q i{position:absolute;left:-.45em;top:-.4em;width:1.5em;height:1.5em;border-radius:50%;background:#d9a441;border:2px solid #1d1916;box-sizing:border-box;font:700 .92em/1.3em var(--g);color:#1d1916;text-align:center}.q b.lo{font-size:.71em;line-height:1.13}.lv.du .e{padding:0 1.5%}.lv.du .d{padding:0 1.3%}.lv.du>div{gap:.45em}.lv.du .ls{--c:6.6em;justify-content:flex-start;padding-top:.45em}.lv.du .ls .ln{height:5.35em}.lv.du .ls .ln h3{font-size:1.4em}.lv.du .ls .ln p{font-size:.9em}.q:hover u,.q:focus-visible u{outline:3px solid #94372f}.q:hover{text-decoration:none!important}@keyframes pagi{from{opacity:0;transform:translateX(10px)}}@media(prefers-reduced-motion:reduce){.lv.in .d>*{animation:none}}
+.lv.in .d>*,.du .e>.gt,.du .e>.ls{animation:pagi .28s ease-out}.lv.du .cp{animation:none}.gt{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:8.55em;align-content:start;gap:.1em .5em;padding-top:.45em}#ov .q{width:100%;min-height:0;padding:0;background:none;color:#1d1916;display:flex;flex-direction:column;align-items:flex-start;text-align:left;justify-content:flex-start}.q u{position:relative;text-decoration:none;display:block;width:5em;height:3.5em;box-sizing:border-box;flex:none;border:2px solid #1d1916;outline:1px solid #1d1916;outline-offset:2px;background-size:143% auto;background-position:50% 21%;margin:3px 0 .3em}.q b{white-space:nowrap;letter-spacing:-.01em;font:700 .8em/1 var(--g);color:#94372f}.q span{font:500 .6em/1.17 Alegreya,serif;margin-top:.3em;text-wrap:pretty}.q i{position:absolute;left:-.45em;top:-.4em;width:1.5em;height:1.5em;border-radius:50%;background:#d9a441;border:2px solid #1d1916;box-sizing:border-box;font:700 .92em/1.3em var(--g);color:#1d1916;text-align:center}.q b.lo{font-size:.71em;line-height:1.13}.lv.du .e{padding:0 1.5%}.lv.du .d{padding:0 1.3%}.lv.du>div{gap:.45em}.lv.du .ls{--c:6.6em;justify-content:flex-start;padding-top:.45em}.lv.du .ls .ln{height:5.35em}.lv.du .ls.xx{justify-content:space-evenly}.lv.du .ls.xx .ln{height:auto}.lv.du .ls .ln h3{font-size:1.4em}.lv.du .ls .ln p{font-size:.9em}.q:hover u,.q:focus-visible u{outline:3px solid #94372f}.q:hover{text-decoration:none!important}@keyframes pagi{from{opacity:0;transform:translateX(10px)}}@media(prefers-reduced-motion:reduce){.lv.in .d>*{animation:none}}
 @media(min-aspect-ratio:85/100){#ov .fimp .e:has(.dqp) h1{font-size:3em}.fimp .e:has(.dqp){gap:.38em}#ov .fimp .e:has(.dqp) .vv{font-size:1.3em!important;text-align:left}.fimp .e:has(.dqp)>p{font-size:.86em}.fimp .e:has(.dqp) .camp{font-size:1.25em}}.dqp{flex:1;min-height:0;display:flex;flex-direction:column;gap:.3em}#ov .in .dqp h2{text-align:left;font-size:1.25em;border-top:2px solid #1d1916;padding-top:.4em}.in .dqp .ls{justify-content:space-evenly}.in .dqp .ls .ln{--c:1.8em;gap:.7em}.in .dqp .ln h3{font-size:1em;margin:0}.in .dqp .ln p{font-size:.72em;line-height:1.1}.in .dqp .ln strong{font-size:1.35em}#dq{display:none}
 @media(max-aspect-ratio:85/100){.dqp{display:none}#dq{display:block}.fimp .d>.fo{margin-bottom:3em;gap:1.2em}.in .fi.m6 .ln{--c:3.4em}.in .fo .go{font-size:1.3em}.sala .d>h2{display:none}.sala .vg{margin-bottom:2.6em}.onl2 .ab{margin:0 0 .8em}}
-@media(max-aspect-ratio:85/100){.in .gv{display:none}.in .ls.mi,.in .ls.m6{--c:4.8em}.in.bt .nm{gap:.1em .5em}.lv.in>div{gap:.7em}.lv.in{justify-content:flex-start;gap:.8em}.lv.in .d{padding-top:0!important;min-height:0}.lv.in .e>.fo{position:absolute;left:15.5vw;bottom:9.5vh;margin:0}.lv.in .d>.fo{margin-left:auto;gap:1.4em}#ov .in h2{font-size:1.95em}.in .ls.gg{--c:7.6em}.in .ln{gap:.8em}.in.bt{flex-direction:column}.in.bt .e{display:contents}.in.bt .cp{order:0;font-size:1.06em;gap:0 .9em}.in.bt .d{order:1;flex:1.5}.in.bt .nm{order:2;font-size:1.1em;margin-bottom:2.4em}.in.bt .gr{width:min(58%,22.5vh)}.in.bt .d>.fo{position:absolute;right:12.5vw;bottom:9.5vh}#ov .in .be h2{font-size:1.8em}.in .be p{min-height:3.9em}.in .be{gap:.35em}.in.bt .rz3{flex:none;gap:.7em}}
+@media(max-aspect-ratio:85/100){.gvm{display:none}.nvp .d{margin-top:.5em}.est{padding:1.2em 2% 0}.xd{justify-content:flex-start;padding-top:.6em}.in .gv{display:none}.in .ls.mi,.in .ls.m6{--c:4.8em}.in.bt .nm{gap:.1em .5em}.lv.in>div{gap:.7em}.lv.in{justify-content:flex-start;gap:.8em}.lv.in .d{padding-top:0!important;min-height:0}.lv.in .e>.fo{position:absolute;left:15.5vw;bottom:9.5vh;margin:0}.lv.in .d>.fo{margin-left:auto;gap:1.4em}#ov .in h2{font-size:1.95em}.in .ls.gg{--c:7.6em}.in .ln{gap:.8em}.in.bt{flex-direction:column}.in.bt .e{display:contents}.in.bt .cp{order:0;font-size:1.06em;gap:0 .9em}.in.bt .d{order:1;flex:1.5}.in.bt .nm{order:2;font-size:1.1em;margin-bottom:2.4em}.in.bt .gr{width:min(58%,22.5vh)}.in.bt .d>.fo{position:absolute;right:12.5vw;bottom:9.5vh}#ov .in .be h2{font-size:1.8em}.in .be p{min-height:3.9em}.in .be{gap:.35em}.in.bt .rz3{flex:none;gap:.7em}}
 #ov .lg0{text-shadow:0 4px 0 #0d0809,3px 5px 0 #0d0809;font:700 clamp(74px,17vh,150px)/.8 var(--g)}
 .row{display:flex;flex-wrap:wrap;gap:10px 14px;justify-content:center;align-items:center}.row label{font-weight:700}
 .seg{display:inline-flex;border:2px solid #bda27a;border-radius:5px;overflow:hidden;background:#0d0809aa}.seg button{min-width:46px;min-height:44px;padding:0 10px;text-align:center;font:700 21px/1 var(--g)}.seg button[aria-pressed=true]{background:#bda27a;color:var(--ink)}
@@ -194,6 +202,11 @@ const R = (() => {
     duende: { n: 'Duende', s: 'Travessura', t: 'Pegue 1 moeda de todos os jogadores.' },
     sacerdote: { n: 'Sacerdote', s: '', q: 2, t: 'Bênção: cure 1 vida de alguém. Ou Penitência: repita uma carta que outro jogador usou nesta rodada.' },
     dragao: { n: 'Dragão', s: 'Sopro de Fogo', rare: 1, t: 'Cause 1 de dano em todos os outros jogadores e no Cujo, e ganhe 2 vidas. Depois, sai do jogo.' },
+    // expansão 2: Espinhos e Rosas
+    cupido: { x: 2, n: 'Cupido', s: 'Flecha', t: 'Ligue dois jogadores até seu próximo turno. O dano em um acerta o outro também.' },
+    amante: { x: 2, n: 'Amante', s: 'Encontro', t: 'Você e alguém escolhem em segredo: rosa ou espinho.' },
+    noiva: { x: 2, n: 'Noiva', s: 'Buquê', t: 'Cure 1 vida de outro jogador. Ele não pode te atacar até seu próximo turno.' },
+    abandonada: { x: 2, n: 'Abandonada', s: 'Rancor', t: 'Cause 1 de dano. Se a pessoa te causou dano desde seu último turno, cause 2.' },
     lamina: { n: 'Lâmina Amaldiçoada', c: 2, t: 'Seu próximo ataque causa +1 de dano.' },
     eclipse: { n: 'Eclipse', c: 2, t: 'Escolha dois jogadores. Eles trocam de mão.' },
     coracao: { n: 'Coração Roubado', c: 2, t: 'Ganhe 1 vida. Não há limite.' },
@@ -206,7 +219,11 @@ const R = (() => {
     chantagem: { n: 'Marionete', c: 4, t: 'Escolha um jogador. Você decide a próxima ação dele.' },
     julgamento: { n: 'Julgamento', c: 4, off: 1, t: 'No 3, todos apontam para alguém. O mais votado perde 1 vida. No empate, todos os empatados perdem.' },
     volta: { n: 'Volta do Além', c: 4, t: 'Reviva um morto com 1 vida e 1 personagem. Pode ser você mesmo, se comprou a carta antes de morrer.' },
-    troca: { n: 'Troca de Corpos', c: 5, t: 'Troque sua quantidade de vidas com a de outro jogador.' }
+    troca: { n: 'Troca de Corpos', c: 5, t: 'Troque sua quantidade de vidas com a de outro jogador.' },
+    cartaamor: { x: 2, n: 'Carta de Amor', c: 2, t: 'Escolha um jogador. Ele te mostra a intenção em segredo ou te dá 2 moedas.' },
+    anel: { x: 2, n: 'Anel de Noivado', c: 3, t: 'Escolha um jogador e role o dado. Por esse número de rodadas, um não causa dano no outro.' },
+    ciumes: { x: 2, n: 'Ciúmes', c: 3, t: 'Até seu próximo turno, sempre que alguém ganhar vida, você ganha 1 também.' },
+    rosanegra: { x: 2, n: 'Rosa Negra', c: 4, re: 1, t: 'Guarde na mão. Se alguém te matar, essa pessoa perde 3 vidas.' }
   };
   const O = {
     oferenda: { n: 'Oferenda', t: 'Todos os vivos precisam sacrificar 1 carta. Se alguém se recusar, falha.' },
@@ -218,7 +235,11 @@ const R = (() => {
     dizimo: { n: 'Dízimo', t: 'O grupo precisa entregar 1 moeda por jogador vivo, divididas como quiser.' },
     confissao: { n: 'Confissão', t: 'Alguém precisa revelar sua intenção secreta para a mesa.' },
     banquete: { n: 'Banquete', t: 'Todos os vivos precisam usar uma habilidade nesta rodada.' },
-    discordia: { n: 'Discórdia', t: 'Pelo menos 3 jogadores precisam perder vida nesta rodada. Com 3 na mesa, bastam 2.' }
+    discordia: { n: 'Discórdia', t: 'Pelo menos 3 jogadores precisam perder vida nesta rodada. Com 3 na mesa, bastam 2.' },
+    par: { x: 2, n: 'Par Perfeito', t: 'Todos apontam para alguém ao mesmo tempo. Dois precisam apontar um para o outro.' },
+    toxico: { x: 2, n: 'Amor Tóxico', t: 'Dois jogadores precisam causar dano um no outro nesta rodada.' },
+    partido: { x: 2, n: 'Coração Partido', t: 'No fim, alguém dá a mão inteira para outro, com pelo menos 2 cartas. Depois, puxa 1.' },
+    adoracao: { x: 2, n: 'Adoração', t: 'No fim, todos precisam dar 1 vida ao Cujo. Ele fica com elas.' }
   };
   // do mais leve ao pior
   const J = [null,
@@ -239,19 +260,24 @@ const R = (() => {
     ruina: { n: 'Ruína', t: 'O Cujo precisa ter perdido pelo menos 5 vidas, ou já ter morrido.', f: S => !!S.ck || S.cujo <= S.cujoMax - 5 },
     martirio: { n: 'Martírio', t: 'Termine com 2 vidas ou menos.', f: (S, i) => S.p[i].hp <= 2 },
     obsessao: { n: 'Obsessão', t: 'Termine com 4 cartas ou mais na mão.', f: (S, i) => S.p[i].hand.length >= 4 },
-    piedade: { n: 'Piedade', t: 'Precisa haver mais vivos do que mortos.', f: S => deads(S) < S.n - deads(S) }
+    piedade: { n: 'Piedade', t: 'Precisa haver mais vivos do que mortos.', f: S => deads(S) < S.n - deads(S) },
+    infiel: { x: 2, n: 'Infiel', t: 'Cause dano em todos os outros jogadores. Com 6 na mesa, bastam 4.', f: (S, i) => (S.p[i].hz || []).length >= Math.min(S.n - 1, 4) },
+    fidelidade: { x: 2, n: 'Fidelidade', t: 'O primeiro jogador que você atacou precisa terminar vivo.', f: (S, i) => S.p[i].pa != null && !S.p[S.p[i].pa].dead },
+    interesseiro: { x: 2, n: 'Interesseiro', t: 'Termine com mais moedas que todos os outros.', f: (S, i) => S.p.every((q, j) => j === i || q.coins < S.p[i].coins) },
+    desapego: { x: 2, n: 'Desapego', t: 'Termine sem nenhum especial na mão e sem moedas.', f: (S, i) => !S.p[i].coins && !S.p[i].hand.some(c => C[c.id].c) }
   };
   const done = (S, i) => !S.p[i].it || !!I[S.p[i].it].f(S, i);
-  const CHAR = Object.keys(C).filter(i => !C[i].c), SPEC = Object.keys(C).filter(i => C[i].c && !C[i].off);
+  const tem = (T, ex) => Object.keys(T).filter(k => !T[k].off && (!T[k].x || ex.includes(T[k].x)));
   const NAMES = ['Você', 'Berta', 'Otto', 'Isolda', 'Gaspar', 'Morgana'];
 
-  function create(n, hp = 5) {
-    const S = { v: 1, u: 0, n, round: 1, ph: 'obj', i: 0, start: 0, roller: 0, seals: [], cujo: n + 2, cujoMax: n + 2, log: [], end: null, mask: null, F: {} };
+  function create(n, hp = 5, ex = []) {
+    const CHAR = tem(C, ex).filter(i => !C[i].c), SPEC = tem(C, ex).filter(i => C[i].c);
+    const S = { v: 1, u: 0, n, round: 1, ph: 'obj', i: 0, start: 0, roller: 0, seals: [], cujo: n + 2, cujoMax: n + 2, log: [], end: null, mask: null, F: {}, ex: [...ex] };
     const mk = id => ({ u: ++S.u, id });
     S.deck = shuf(CHAR.flatMap(id => Array.from({ length: C[id].rare ? 1 : C[id].q || 4 }).map(() => mk(id)))); S.sdeck = shuf(SPEC.flatMap(id => [mk(id), mk(id)]));
-    S.odeck = shuf(Object.keys(O)); S.grave = S.deck.splice(0, 4); S.shop = S.sdeck.splice(0, 3); S.obj = null;
+    S.odeck = shuf(tem(O, ex)); S.grave = S.deck.splice(0, 4); S.shop = S.sdeck.splice(0, 3); S.obj = null;
     S.p = Array.from({ length: n }, (_, i) => ({ n: `‹${i}›`, hp, hand: S.deck.splice(0, 3), coins: 1, dead: false, blade: 0, skip: 0, hij: null, hate: Array(n).fill(0), ag: .6 + rnd() * .8, co: .3 + rnd() * .7, kills: 0, st: [0, 0, 0, 0] }));
-    const its = shuf(Object.keys(I).filter(k => n > 3 || !['massacre', 'piedade'].includes(k))); S.p.forEach((p, i) => p.it = its[i]); S.fails = 0;
+    const its = shuf(tem(I, ex).filter(k => n > 3 || !['massacre', 'piedade'].includes(k))); S.p.forEach((p, i) => p.it = its[i]); S.fails = 0;
     S.start = ri(n); S.roller = (S.start + n - 1) % n; return S;
   }
   const alive = S => S.p.map((_, i) => i).filter(i => !S.p[i].dead);
@@ -259,11 +285,16 @@ const R = (() => {
   const N = (S, i) => i === 'cujo' ? 'o Cujo' : S.p[i].n, ob = (S, i) => i === 'cujo' ? 'o Cujo' : `«${i}»`;
   const order = (S, from) => { const a = []; for (let k = 0; k < S.n; k++) { const j = (from + k) % S.n; if (!S.p[j].dead) a.push(j); } return a; };
   const effGrave = S => { for (let k = S.grave.length - 1; k >= 0; k--) if (S.grave[k].id !== 'necromante') return S.grave[k].id; return null; };
+  // Espinhos e Rosas: quem não pode causar dano em quem (Anel de Noivado, Buquê)
+  const noivos = (S, i, t) => alive(S).length > 2 && (S.an || []).some(x => (x.a === i && x.b === t) || (x.a === t && x.b === i));
+  const veda = (S, i, t) => t !== 'cujo' && (noivos(S, i, t) || (S.p[i].nb || []).includes(t));
+  const alvos = (S, i) => [...others(S, i).filter(j => !veda(S, i, j)), ...(S.F.cdead ? [] : ['cujo'])];
   function usable(S, i, id) {
     if (C[id].re) return false; const o = others(S, i);
     if (id === 'necromante') { const e = effGrave(S); return !!e && !C[e].re && usable(S, i, e); }
     if (id === 'metamorfo') return o.some(j => S.p[j].hand.length);
     if (id === 'volta') return S.p.some(p => p.dead);
+    if (['vampiro', 'papao', 'abandonada'].includes(id)) return alvos(S, i).length > 0;
     if (id === 'duende') return o.some(j => S.p[j].coins);
     return o.length > 0;
   }
@@ -283,7 +314,7 @@ const R = (() => {
     function drawChar(i, n = 1) { while (n-- > 0) { if (!S.deck.length) S.deck = shuf(S.grave.splice(0)); const c = S.deck.pop(); if (!c) return; P(i).hand.push(c); } }
     const bury = c => C[c.id].c ? S.sdeck.unshift(c) : S.grave.push(c);
     function check(fim) { // fim: a rodada acabou, e só aí o Ritual acontece
-      if (S.end) return; const a = alive(S);
+      if (S.end || S.sus) return; const a = alive(S);
       if (!a.length) S.end = { w: 'cujo', p: [] }; else if (a.length === 1) S.end = { w: 'pacto', p: a };
       else if (fim && S.seals.length >= 3 && S.round > (S.rt || 0) && (S.fallen || S.p.some(p => p.dead))) { const w = a.filter(i => done(S, i)); S.end = w.length ? { w: 'ritual', p: w } : { w: 'cujo', rit: 1, p: [] }; }
     }
@@ -291,10 +322,10 @@ const R = (() => {
     const sc = (i, k, n) => { const p = P(i); (p.st = p.st || [0, 0, 0, 0])[k] += n; }; // placar da partida: dano causado, dano tomado, moedas gastas, moedas ganhas
     async function lose(i, n, by = null, sac) { // perde vida, sem reação
       const p = P(i); if (p.dead || n <= 0) return 0; const d = Math.min(n, p.hp); p.hp -= d; mark('lost', i); if (!sac) sc(i, 1, d); if (by != null && by !== 'cujo' && by !== i) sc(by, 0, d);
-      if (by != null && by !== 'cujo' && by !== i) p.hate[by] += d * 1.5;
+      if (by != null && by !== 'cujo' && by !== i) { p.hate[by] += d * 1.5; (p.dn = p.dn || {})[by] = S.tc || 0; const h = P(by).hz = P(by).hz || []; if (!h.includes(i)) h.push(i); (S.F.dm = S.F.dm || []).push(by + '>' + i); }
       await fx(`${p.n} perde ${d} ${d > 1 ? 'vidas' : 'vida'}.`, { hurt: i, d });
       if (p.hp <= 0) {
-        const vt = take(i, c => c.id === 'volta'); p.dead = true; p.hand.splice(0).forEach(bury); p.blade = p.sh = p.ex = 0; p.hij = null; p.cu = 0; p.skip = 0; S.F.died = 1; if (S.fallen) S.F.sg = 1; S.fallen = 1; if (by != null && by !== 'cujo' && by !== i) P(by).kills = (P(by).kills || 0) + 1; S.F.victims = [...(S.F.victims || []), i];
+        const rn = by != null && by !== i ? take(i, c => c.id === 'rosanegra') : null, vt = take(i, c => c.id === 'volta'); p.dead = true; p.hand.splice(0).forEach(bury); p.blade = p.sh = p.ex = 0; p.hij = null; p.cu = 0; p.skip = 0; S.F.died = 1; if (S.fallen) S.F.sg = 1; S.fallen = 1; if (by != null && by !== 'cujo' && by !== i) P(by).kills = (P(by).kills || 0) + 1; S.F.victims = [...(S.F.victims || []), i];
         let m = `${p.n} morreu.`; if (by != null && by !== 'cujo' && by !== i && p.coins) { P(by).coins += p.coins; sc(by, 3, p.coins); m += ` ${N(S, by)} fica com ${p.coins} ${p.coins > 1 ? 'moedas' : 'moeda'}.`; } p.coins = 0;
         await fx(m, { die: i });
         if (vt) { // Volta do Além em si mesmo, só se já estava na mão
@@ -302,13 +333,27 @@ const R = (() => {
           if (y) { S.F.used = 1; await fx(`${p.n} usa a Volta do Além em si mesmo.`, { card: 'volta', a: i }); { p.dead = false; p.hp = 1; drawChar(i); await fx(`${p.n} volta do além com 1 vida e 1 personagem!`, { heal: i, d: 1, big: 1 }); } }
           bury(vt);
         }
+        if (rn) {
+          bury(rn); S.F.used = 1; await fx(by === 'cujo' ? `A Rosa Negra de ${ob(S, i)} fere o Cujo.` : `A Rosa Negra de ${ob(S, i)} fere ${ob(S, by)}.`, { card: 'rosanegra', a: i, b: by, slow: 1 });
+          if (by === 'cujo') { const k = Math.min(3, S.cujo); S.cujo -= k; await fx(`O Cujo perde ${k} ${k > 1 ? 'vidas' : 'vida'}.`, { hurt: 'cujo', d: k }); if (S.cujo <= 0) { S.F.cdead = 1; S.ck = 1; await fx('A Rosa Negra matou o Cujo!', { big: 1 }); } }
+          else await lose(by, 3, null);
+        }
         if (S.seals.length >= 3 && !S.F.sg && P(i).dead && alive(S).length > 1) { S.F.sg = 1; await fx('O sangue foi derramado. O Ritual começou e acaba no fim desta rodada!', { big: 1, cj: 1, sang: 1 }); }
-        check();
+        if (!S._lk) await flecha(i, d, by, sac);
+        check(); return d;
       }
+      if (!S._lk) await flecha(i, d, by, sac);
       return d;
     }
+    async function flecha(i, d, by, sac) { // Cupido: o dano em um acerta o outro, uma vez só
+      const l = S.li; if (sac || !l || (l.a !== i && l.b !== i)) return; const j = l.a === i ? l.b : l.a; if (P(j).dead) return;
+      S._lk = 1; await fx(`A flecha do Cupido leva o dano até ${ob(S, j)}.`, { card: 'cupido', b: j }); await lose(j, d, by === j ? null : by); S._lk = 0;
+    }
+    async function ciumes(i) { for (const j of alive(S)) if (j !== i && P(j).ci && !over()) { P(j).hp++; await fx(`${N(S, j)} morre de ciúmes e ganha 1 vida.`, { heal: j, d: 1 }); } }
     async function damage(i, n, by, passed) { // dano de ataque: o Humano pode passar
-      const p = P(i); if (p.dead || over()) return 0;
+      const p = P(i); if (p.dead || over()) return 0; const pes = typeof by === 'number' && by !== i;
+      if (pes && !passed && P(by).pa == null) P(by).pa = i;
+      if (pes && veda(S, by, i)) { await fx(noivos(S, by, i) ? `O Anel de Noivado protege ${ob(S, i)} de ${ob(S, by)}.` : `Pelo Buquê, ${ob(S, by)} não pode atacar ${ob(S, i)}.`, { card: noivos(S, by, i) ? 'anel' : 'noiva', b: i }); return 0; }
       if (by !== 'cujo' && by !== i && await blocked(i, by)) return 0;
       if (!passed && p.hand.some(c => c.id === 'humano') && others(S, i).length) { // só quem vai sofrer o dano pode reagir
         const t = await pick(i, 'humano', `${by === 'cujo' ? 'O Cujo' : N(S, by)} vai causar ${n} de dano em você. Usar o Humano e passar para quem?`, [...popt(others(S, i)), { v: null, l: 'Aceitar o dano' }], { n, by });
@@ -322,7 +367,7 @@ const R = (() => {
     }
     async function hitCujo(i, n) {
       if (S.F.cdead) return; const d = Math.min(n, S.cujo); S.cujo -= d; S.F.cd = (S.F.cd || 0) + d; sc(i, 0, d); if (!P(i).dead) { P(i).coins += d; sc(i, 3, d); } await fx(`O Cujo perde ${d} ${d > 1 ? 'vidas' : 'vida'}, e ${ob(S, i)} ganha ${d} ${d > 1 ? 'moedas' : 'moeda'}.`, { hurt: 'cujo', d });
-      if (S.cujo <= 0) { S.F.cdead = 1; const p = P(i); p.hp += 2; p.coins += 4; sc(i, 3, 4); drawChar(i); S.dom = i; S.ck = 1; await fx(`${p.n} matou o Cujo e ganha 2 vidas, 4 moedas e 1 personagem! Na próxima rodada, escolhe quem ele ataca.`, { heal: i, d: 2, big: 1 }); }
+      if (S.cujo <= 0) { S.F.cdead = 1; const p = P(i); p.hp += 2; p.coins += 4; sc(i, 3, 4); drawChar(i); S.dom = i; S.ck = 1; await fx(`${p.n} matou o Cujo e ganha 2 vidas, 4 moedas e 1 personagem! Na próxima rodada, escolhe quem ele ataca.`, { heal: i, d: 2, big: 1 }); await ciumes(i); }
     }
     const take = (i, f) => { const h = P(i).hand, k = h.findIndex(f); return k < 0 ? null : h.splice(k, 1)[0]; };
     async function cursed(i, nome) { // maldição da Bruxa: vale para a próxima habilidade de personagem
@@ -343,17 +388,22 @@ const R = (() => {
           const h = P(t).hand.map(c => c.id).filter(x => x !== 'metamorfo' && !(x === 'necromante' && effGrave(S) === 'metamorfo') && usable(S, i, x)); if (!h.length) return { id: null, seen: t };
           const x = await pick(d, 'copia', `A mão de ${ob(S, t)}. Copiar qual?`, [...new Set(h)].map(x => ({ v: x, l: C[x].n, card: x })), { i }); return { ...(await prep(x, i, d)), via: 'metamorfo' };
         }
-        case 'vampiro': return { id, t: await T([...o, ...(S.F.cdead ? [] : ['cujo'])], 'Atacar quem com o Vampiro?') };
-        case 'papao': return { id, t: await T([...o, ...(S.F.cdead ? [] : ['cujo'])], 'Causar 2 de dano em quem?') };
+        case 'vampiro': return { id, t: await T(alvos(S, i), 'Atacar quem com o Vampiro?') };
+        case 'papao': return { id, t: await T(alvos(S, i), 'Causar 2 de dano em quem?') };
         case 'sacerdote': {
           const l = usadas(S, i); if (l.length) { const x = await pick(d, 'penitencia', 'Curar 1 vida, ou repetir uma carta usada nesta rodada?', [{ v: 'bencao', l: 'Bênção', card: 'sacerdote' }, ...l.map(v => ({ v, l: C[v].n, card: v }))], { i }); if (x !== 'bencao') return { ...(await prep(x, i, d)), via: 'sacerdote' }; }
           return { id, t: await T(alive(S), 'Curar 1 vida de quem?') };
         }
+        case 'abandonada': return { id, t: await T(alvos(S, i), 'Causar dano em quem?') };
+        case 'amante': return { id, t: await T(o, 'Encontro com quem?') };
+        case 'noiva': return { id, t: await T(o, 'Curar 1 vida de quem?') };
+        case 'cartaamor': return { id, t: await T(o, 'Carta de Amor para quem?') };
+        case 'anel': return { id, t: await T(o, 'Ficar noivo de quem?') };
         case 'bruxa': return { id, t: await T(o, 'Amaldiçoar quem?') };
         case 'chantagem': return { id, t: await T(o, 'Decidir a próxima ação de quem?') };
         case 'troca': return { id, t: await T(o, 'Trocar de vida com quem?') };
         case 'volta': return { id, t: await T(S.p.map((_, j) => j).filter(j => P(j).dead), 'Reviver quem?') };
-        case 'eclipse': case 'duelo': { const w = id === 'duelo' ? 'duela' : 'troca de mão', t = await T(alive(S), `Quem ${w}? Escolha o primeiro.`); return { id, t, t2: await pick(d, 'alvo2', `E com quem ${ob(S, t)} ${w}?`, popt(others(S, t)), { id, i, t }) }; }
+        case 'cupido': case 'eclipse': case 'duelo': { const w = id === 'duelo' ? 'duela' : id === 'cupido' ? 'leva a flecha' : 'troca de mão', t = await T(alive(S), `Quem ${w}? Escolha o primeiro.`); return { id, t, t2: await pick(d, 'alvo2', `E com quem ${ob(S, t)} ${w}?`, popt(others(S, t)), { id, i, t }) }; }
         case 'ganancia': { const l = o.filter(j => P(j).hand.length), t = await pick(d, 'ganancia', 'Ganância: o que você quer?', [{ v: null, l: 'Puxar 2 personagens' }, ...popt(l).map(x => ({ ...x, l: 'Roubar de ' + x.l }))], { i }); return { id, t }; }
         default: return { id };
       }
@@ -361,10 +411,20 @@ const R = (() => {
     async function apply(ev, i, d) {
       const p = P(i), { id, t, t2 } = ev; if (over()) return; if (p.dead) return;
       switch (id) {
-        case 'vampiro': { const f = 1 + pay(p); let n; if (t === 'cujo') { n = S.F.cdead ? 0 : Math.min(f, S.cujo); await hitCujo(i, f); } else { S.F.hit = 1; n = await damage(t, f, i); } if (n && !p.dead && !over()) { p.hp += n; await fx(`${p.n} ganha ${n} ${n > 1 ? 'vidas' : 'vida'}.`, { heal: i, d: n }); } break; }
+        case 'vampiro': { const f = 1 + pay(p); let n; if (t === 'cujo') { n = S.F.cdead ? 0 : Math.min(f, S.cujo); await hitCujo(i, f); } else { S.F.hit = 1; n = await damage(t, f, i); } if (n && !p.dead && !over()) { p.hp += n; await fx(`${p.n} ganha ${n} ${n > 1 ? 'vidas' : 'vida'}.`, { heal: i, d: n }); await ciumes(i); } break; }
         case 'bruxa': if (P(t).dead || await blocked(t, i)) break; P(t).cu = 1; P(t).hate[i] += 1; await fx(`${N(S, t)} está sob maldição: a próxima habilidade falha.`); break;
         case 'papao': { const n = 2 + pay(p); if (t === 'cujo') await hitCujo(i, n); else { S.F.hit = 1; await damage(t, n, i); } if (!over()) await lose(i, 1, i); break; }
-        case 'dragao': S.F.hit = 1; for (const j of order(S, i + 1)) if (j !== i && !over()) await damage(j, 1, i); if (!over()) await hitCujo(i, 1); if (!over() && !p.dead) { p.hp += 2; await fx(`${p.n} ganha 2 vidas.`, { heal: i, d: 2 }); } break;
+        case 'cupido': if (P(t).dead || P(t2).dead) break; S.li = { by: i, a: t, b: t2 }; await fx(`A flecha liga ${ob(S, t)} e ${ob(S, t2)}. O dano em um acerta o outro.`); break;
+        case 'abandonada': { const raiva = t !== 'cujo' && ((p.dn || {})[t] ?? -1) >= (p.l0 || 0), n = (raiva ? 2 : 1) + pay(p); if (t === 'cujo') await hitCujo(i, n); else { S.F.hit = 1; if (raiva) await fx(`${p.n} não esqueceu o que ${ob(S, t)} fez.`); await damage(t, n, i); } break; }
+        case 'noiva': if (P(t).dead) break; P(t).hp++; if (t !== i) { (P(t).nb = P(t).nb || []).push(i); P(t).hate[i] = Math.max(0, P(t).hate[i] - 1); } await fx(`${N(S, t)} ganha 1 vida${t === i ? '' : ` e não pode atacar ${ob(S, i)}`}.`, { heal: t, d: 1 }); await ciumes(t); break;
+        case 'amante': {
+          if (P(t).dead || await blocked(t, i)) break; const op = [{ v: 'rosa', l: 'Rosa', card: 'rosa' }, { v: 'espinho', l: 'Espinho', card: 'espinho' }], ask2 = (q, eu, ele) => pick(q, 'encontro', `Encontro com ${ob(S, ele)}. Escolha em segredo: rosa ou espinho?`, op, { eu, ele });
+          const [a, b] = await Promise.all([ask2(d, i, t), ask2(t, t, i)]); await fx(`Encontro: ${N(S, i)} escolheu ${a}, e ${ob(S, t)} escolheu ${b}.`, { slow: 1, big: 1 });
+          if (a === 'rosa' && b === 'rosa') { for (const j of [i, t]) { P(j).hp += 2; await fx(`${N(S, j)} ganha 2 vidas.`, { heal: j, d: 2 }); await ciumes(j); } P(t).hate[i] = Math.max(0, P(t).hate[i] - 2); p.hate[t] = Math.max(0, p.hate[t] - 2); }
+          else if (a !== b) { const e = a === 'espinho' ? i : t, v = e === i ? t : i; P(e).coins += 3; sc(e, 3, 3); await fx(`${N(S, e)} trai ${ob(S, v)} e ganha 3 moedas.`, { a: e }); P(v).hate[e] += 2; await lose(v, 1, e); }
+          else { S.sus = 1; await lose(i, 2, t); if (!P(t).dead) await lose(t, 2, i); S.sus = 0; check(); }
+          break; }
+        case 'dragao': S.F.hit = 1; for (const j of order(S, i + 1)) if (j !== i && !over()) await damage(j, 1, i); if (!over()) await hitCujo(i, 1); if (!over() && !p.dead) { p.hp += 2; await fx(`${p.n} ganha 2 vidas.`, { heal: i, d: 2 }); await ciumes(i); } break;
         case 'mago': { const c = []; for (let k = 0; k < 3; k++) { if (!S.deck.length) S.deck = shuf(S.grave.splice(0)); if (S.deck.length) c.push(S.deck.pop()); } if (!c.length) break; const u = await pick(d, 'mago', `Usar qual agora?${c.some(x => !usable(S, i, x.id)) ? ' A que não der para usar vai para a mão.' : ''}`, c.map(x => ({ v: x.u, l: C[x.id].n, card: x.id })), { i });
           const y = c.find(x => x.u === u); S.deck.unshift(...c.filter(x => x.u !== u));
           const e2 = usable(S, i, y.id) ? await prep(y.id, i, d) : { id: null };
@@ -377,12 +437,19 @@ const R = (() => {
           const l = []; for (const j of order(S, i + 1)) if (j !== i && P(j).coins && !await blocked(j, i)) { P(j).coins--; P(j).hate[i] += .6; l.push(j); } p.coins += l.length; sc(i, 3, l.length);
           await fx(l.length ? `${p.n} pega 1 moeda de ${l.map(j => ob(S, j)).join(', ').replace(/, ([^,]*)$/, ' e $1')}.` : `${p.n} não consegue pegar nenhuma moeda.`, { a: i, take: l }); break;
         }
-        case 'sacerdote': if (P(t).dead) break; P(t).hp++; if (t !== i) P(t).hate[i] = Math.max(0, P(t).hate[i] - 2); await fx(`${N(S, t)} ganha 1 vida.`, { heal: t, d: 1 }); break;
+        case 'sacerdote': if (P(t).dead) break; P(t).hp++; if (t !== i) P(t).hate[i] = Math.max(0, P(t).hate[i] - 2); await fx(`${N(S, t)} ganha 1 vida.`, { heal: t, d: 1 }); await ciumes(t); break;
         case 'lamina': p.blade++; await fx(`O próximo ataque de ${ob(S, i)} causa +${p.blade}.`); break;
         case 'eclipse': if (P(t).dead || P(t2).dead) break; [P(t).hand, P(t2).hand] = [P(t2).hand, P(t).hand]; await fx(`${N(S, t)} e ${ob(S, t2)} trocam de mão.`); break;
+        case 'ciumes': p.ci = 1; await fx(`${p.n} está de olho na vida dos outros.`); break;
+        case 'anel': { if (P(t).dead) break; const n = roll(); await fx(`Anel de Noivado: ${n} ${n > 1 ? 'rodadas' : 'rodada'} para ${ob(S, i)} e ${ob(S, t)}.`, { dice: [n], by: i, lb: 'Quanto dura o noivado?' }); S.an = (S.an || []).filter(x => !([x.a, x.b].includes(i) && [x.a, x.b].includes(t))); S.an.push({ a: i, b: t, n }); break; }
+        case 'cartaamor': {
+          if (P(t).dead) break; const v = P(t).coins >= 2 ? await pick(t, 'carta', `Carta de Amor de ${ob(S, i)}. O que você faz?`, [{ v: 'mostra', l: 'Mostrar a intenção' }, { v: 'paga', l: 'Dar 2 moedas' }], { de: i }) : 'mostra';
+          if (v === 'paga') { P(t).coins -= 2; sc(t, 2, 2); p.coins += 2; sc(i, 3, 2); await fx(`${N(S, t)} dá 2 moedas para ${ob(S, i)}.`, { a: i, take: [t] }); }
+          else { if (!(p.sei = p.sei || []).includes(t)) p.sei.push(t); await fx(`${N(S, t)} mostra a intenção para ${ob(S, i)}: ⟦${P(t).it}|${i}|${t}⟧.`, { slow: 1 }); }
+          break; }
         case 'escudo': p.sh = (p.sh || 0) + 1; await fx(`${p.n} levanta o escudo.`); break;
         case 'ampulheta': p.ex = (p.ex || 0) + 1; await fx(`${p.n} vai fazer ${p.ex + 1} ações neste turno.`); break;
-        case 'coracao': p.hp++; await fx(`${p.n} ganha 1 vida.`, { heal: i, d: 1 }); break;
+        case 'coracao': p.hp++; await fx(`${p.n} ganha 1 vida.`, { heal: i, d: 1 }); await ciumes(i); break;
         case 'ganancia': if (t == null || !P(t).hand.length) { drawChar(i, 2); await fx(`${p.n} puxa 2 personagens.`); } else { const c = P(t).hand.splice(ri(P(t).hand.length), 1)[0]; p.hand.push(c); P(t).hate[i] += 1; await fx(`${p.n} rouba ⟦${c.id}|${i}|${t}⟧ de ${ob(S, t)}.`); } break;
         case 'duelo': {
           if (P(t).dead || P(t2).dead) break; let a, b; do { for (const j of [t, t2]) await rolar(j, `Duelo contra ${ob(S, j === t ? t2 : t)}. Quem tirar o maior decide o que o outro perde.`, 'rola o dado do Duelo'); a = roll(); b = roll(); await fx(`Duelo: ${N(S, t)} tira ${a}, ${ob(S, t2)} tira ${b}${a === b ? '. Empate, de novo' : ''}.`, { dice: [a, b], luck: [t, t2], win: a === b ? [t, t2] : [a > b ? t : t2], lh: 'Duelo' }); } while (a === b);
@@ -412,7 +479,7 @@ const R = (() => {
       if (over()) return; if (!C[id].c && !P(i).dead) drawChar(i);
     }
     function legal(i) {
-      const p = P(i), a = others(S, i).map(t => ({ k: 'atk', t })); if (!S.F.cdead) a.push({ k: 'atk', t: 'cujo' });
+      const p = P(i), a = others(S, i).filter(t => !veda(S, i, t)).map(t => ({ k: 'atk', t })); if (!S.F.cdead) a.push({ k: 'atk', t: 'cujo' });
       a.push({ k: 'coin' }, { k: 'draw' }); p.hand.forEach(c => usable(S, i, c.id) && a.push({ k: 'use', u: c.u, id: c.id })); S.shop.forEach((c, x) => p.coins >= C[c.id].c && p.br !== S.round && a.push({ k: 'buy', x, id: c.id })); return a;
     }
 
@@ -431,7 +498,7 @@ const R = (() => {
         const i = w[0], p = P(i), o = [{ v: 'moedas', l: '3 moedas' }, { v: 'vida', l: '1 vida' }]; if (S.shop.length) o.push({ v: 'loja', l: '1 carta da loja, de graça' });
         const x = await pick(i, 'sorte', 'Você ganhou a Noite da Sorte! Escolha o prêmio.', o);
         if (x === 'moedas') { p.coins += 3; sc(i, 3, 3); await fx(`${p.n} ganha 3 moedas.`, { a: i }); }
-        if (x === 'vida') { p.hp++; await fx(`${p.n} ganha 1 vida.`, { heal: i, d: 1 }); }
+        if (x === 'vida') { p.hp++; await fx(`${p.n} ganha 1 vida.`, { heal: i, d: 1 }); await ciumes(i); }
         if (x === 'loja') { const u = await pick(i, 'premio', 'Levar qual carta?', S.shop.map(c => ({ v: c.u, l: C[c.id].n, card: c.id }))), k = S.shop.findIndex(c => c.u === u), c = S.shop.splice(k, 1)[0]; p.hand.push(c); await fx(`${p.n} leva ${C[c.id].n} de graça.`, { card: c.id, a: i }); }
         return;
       }
@@ -447,7 +514,9 @@ const R = (() => {
     }
     if (S.ph === 'turn') {
       if (S.i >= S.n) { S.ph = 'cujo'; return; }
-      const i = (S.start + S.i) % S.n, p = P(i); S.i++; if (p.dead) return;
+      const i = (S.start + S.i) % S.n, p = P(i); S.i++;
+      if (S.tn !== S.round * 10 + i) { S.tn = S.round * 10 + i; S.tc = (S.tc || 0) + 1; p.l0 = p.l1 || 0; p.l1 = S.tc; p.ci = 0; if (S.li && S.li.by === i) S.li = null; S.p.forEach(q => { if (q.nb) q.nb = q.nb.filter(j => j !== i); }); }
+      if (p.dead) return;
       if (p.skip) { p.skip = 0; await fx(`${p.n} foi arrastado e perde o turno.`, { turn: i }); return; }
       let d = i; if (p.hij != null) { if (!P(p.hij).dead) d = p.hij; p.hij = null; }
       const a = await ask(d, { t: 'action', as: i, legal: legal(i).filter(x => d === i || x.k !== 'buy' && (x.k !== 'use' || !C[x.id].c)) });
@@ -478,6 +547,19 @@ const R = (() => {
         const s = a.reduce((x, i) => x + g[i], 0); S.F.ok = s >= k; if (s >= k) a.forEach(i => { P(i).coins -= g[i]; sc(i, 2, g[i]); });
         await fx('Dízimo: ' + a.map(i => `${N(S, i)} oferece ${g[i]}`).join(', ') + `. Total ${s} de ${k}.`, { slow: 1 }); a.forEach(i => !g[i] && P(i).coins && a.forEach(j => j !== i && (P(j).hate[i] += .8)));
       }
+      if (S.obj === 'par' && a.length > 1) {
+        const g = {}; await Promise.all(a.map(async i => { g[i] = await pick(i, 'par', 'Par Perfeito: apontar para quem? Dois precisam apontar um para o outro.', popt(others(S, i)), {}); }));
+        S.F.ok = a.some(i => g[g[i]] === i); await fx('Par Perfeito: ' + a.map(i => `${N(S, i)} aponta ${ob(S, g[i])}`).join(', ') + '.', { slow: 1 });
+      }
+      if (S.obj === 'partido') for (const i of a) {
+        if (P(i).hand.length < 2) continue; const t = await pick(i, 'partido', 'Coração Partido: dar a mão inteira para alguém? Depois, você puxa 1 personagem.', [...popt(others(S, i)), { v: null, l: 'Não dar' }], {}); if (t == null) continue;
+        const h = P(i).hand.splice(0); P(t).hand.push(...h); drawChar(i); S.F.ok = 1; P(t).hate[i] = 0; await fx(`${N(S, i)} entrega ${h.length} cartas para ${ob(S, t)}.`, { a: i, b: t, big: 1 }); break;
+      }
+      if (S.obj === 'adoracao') {
+        const g = {}; await Promise.all(a.map(async i => { g[i] = await pick(i, 'adoracao', `Adoração: dar 1 vida ao Cujo?${P(i).hp === 1 ? ' Você vai morrer.' : ''} Se alguém recusar, ninguém perde nada.`, [{ v: 1, l: P(i).hp === 1 ? 'Dar a vida e morrer' : 'Dar 1 vida' }, { v: 0, l: 'Recusar' }], {}); }));
+        const no = a.filter(i => !g[i]); if (no.length) { await fx(`Adoração: ${no.map(i => N(S, i)).join(', ').replace(/, ([^,]*)$/, ' e $1')} ${no.length > 1 ? 'recusaram' : 'recusou'}.`, { slow: 1 }); no.forEach(i => a.forEach(j => j !== i && (P(j).hate[i] += .8))); }
+        else { S.F.ok = 1; await fx('Todos se ajoelham.', { slow: 1 }); S.sus = 1; for (const i of a) await lose(i, 1, null, 1); S.sus = 0; if (!S.F.cdead) { S.cujo += a.length; await fx(`O Cujo ganha ${a.length} vidas.`, { cj: 1 }); } check(); }
+      }
       if (S.obj === 'confissao') { // em ordem: o primeiro que aceitar basta
         const l = a.filter(i => !P(i).pub); S.F.ok = !l.length;
         for (const i of l) if (await pick(i, 'confissao', `Confissão: revelar sua intenção, ${I[P(i).it].n}, para a mesa? Se ninguém revelar, falha.`, [{ v: 1, l: 'Revelar' }, { v: 0, l: 'Ficar quieto' }], {})) { P(i).pub = 1; S.F.ok = 1; await fx(`${N(S, i)} confessa: a intenção é ${I[P(i).it].n}.`, { a: i, big: 1 }); break; }
@@ -505,9 +587,10 @@ const R = (() => {
     }
     if (S.ph === 'seal') {
       const F = S.F, k = S.obj; if (k) {
-        const ok = { oferenda: F.ok, sacrificio: F.ok, cacada: F.cd >= 3 || F.cdead, vontade: F.died, jejum: !F.used, tregua: !F.hit, dizimo: F.ok, confissao: F.ok, banquete: alive(S).every(i => (F.ab || []).includes(i)), discordia: (F.lost || []).length >= (S.n > 3 ? 3 : 2) }[k];
-        if (ok) { S.seals.push(k); if (S.seals.length === 3) S.rt = S.round; await fx(`${O[k].n} ${['sacrificio', 'jejum', 'dizimo', 'banquete'].includes(k) ? 'cumprido' : 'cumprida'}! O grupo tem ${S.seals.length} ${S.seals.length > 1 ? 'selos' : 'selo'}.`, { seal: 1, slow: 1 }); if (S.seals.length === 3) await fx(S.fallen || S.p.some(p => p.dead) ? 'O Ritual começou! Vocês têm só MAIS UMA rodada.' : 'Os selos foram concluídos, mas o ritual pede por sangue. ELIMINE um jogador!', { big: 1, cj: 1, sang: 1 }); } else { S.odeck.unshift(k); S.fails = (S.fails || 0) + 1; await fx(`${O[k].n} falhou.`, { slow: 1 }); }
+        const ok = { oferenda: F.ok, sacrificio: F.ok, cacada: F.cd >= 3 || F.cdead, vontade: F.died, jejum: !F.used, tregua: !F.hit, dizimo: F.ok, confissao: F.ok, par: F.ok, partido: F.ok, adoracao: F.ok, toxico: (F.dm || []).some(x => (F.dm || []).includes(x.split('>').reverse().join('>'))), banquete: alive(S).every(i => (F.ab || []).includes(i)), discordia: (F.lost || []).length >= (S.n > 3 ? 3 : 2) }[k];
+        if (ok) { S.seals.push(k); if (S.seals.length === 3) S.rt = S.round; await fx(`${O[k].n} ${['sacrificio', 'jejum', 'dizimo', 'banquete', 'par', 'toxico', 'partido'].includes(k) ? 'cumprido' : 'cumprida'}! O grupo tem ${S.seals.length} ${S.seals.length > 1 ? 'selos' : 'selo'}.`, { seal: 1, slow: 1 }); if (S.seals.length === 3) await fx(S.fallen || S.p.some(p => p.dead) ? 'O Ritual começou! Vocês têm só MAIS UMA rodada.' : 'Os selos foram concluídos, mas o ritual pede por sangue. ELIMINE um jogador!', { big: 1, cj: 1, sang: 1 }); } else { S.odeck.unshift(k); S.fails = (S.fails || 0) + 1; await fx(`${O[k].n} falhou.`, { slow: 1 }); }
       }
+      if (S.an) { const v = alive(S); S.an.forEach(x => x.n--); const f = S.an.filter(x => x.n <= 0 && !P(x.a).dead && !P(x.b).dead); S.an = S.an.filter(x => x.n > 0 && !P(x.a).dead && !P(x.b).dead && v.length > 2); for (const x of f) await fx(`O noivado de ${ob(S, x.a)} e ${ob(S, x.b)} acabou.`); }
       check(true); S.round++; S.ph = 'obj'; S.roller = (S.roller + 1) % S.n; S.p.forEach(p => p.hate = p.hate.map(x => x * .75));
     }
   }
@@ -516,15 +599,18 @@ const R = (() => {
   const nz = k => (rnd() - .5) * k;
   // vontade de cooperar: corre para o selo se já cumpriu, atrasa se não
   const coo = (S, i) => { const p = S.p[i]; if (p.it === 'heresia' && (S.fails || 0) < 2) return .05; if (S.seals.length < 2 || !p.it) return p.co; return done(S, i) ? Math.min(1, p.co + .4) : p.co * .35; };
-  function want(S, i, t) { const p = S.p[i], q = S.p[t], a = others(S, i).map(j => S.p[j].hp), av = a.reduce((x, y) => x + y, 0) / a.length; return p.hate[t] + (q.hp - av) * .7 + q.coins * .15 + q.hand.length * .1 + nz(1.6) + (p.it === 'vinganca' && t === left(S, i) ? 2 : 0) - (p.it === 'juramento' && t === right(S, i) ? 4 : 0) + (q.pub && S.seals.length > 1 && done(S, t) ? 1.3 : 0) + (p.it === 'massacre' && deads(S) < 2 ? .6 : 0) + (p.it === 'sede' && !p.kills ? (q.hp <= 1 ? 2 : .4) : 0) - (p.it === 'piedade' && deads(S) >= 1 && q.hp <= 2 ? 2 : 0); }
+  function want(S, i, t) { const p = S.p[i], q = S.p[t], a = others(S, i).map(j => S.p[j].hp), av = a.reduce((x, y) => x + y, 0) / a.length; return p.hate[t] + (q.hp - av) * .7 + q.coins * .15 + q.hand.length * .1 + nz(1.6) + (p.it === 'vinganca' && t === left(S, i) ? 2 : 0) - (p.it === 'juramento' && t === right(S, i) ? 4 : 0) + (q.pub && S.seals.length > 1 && done(S, t) ? 1.3 : 0) + (p.it === 'massacre' && deads(S) < 2 ? .6 : 0) + (p.it === 'sede' && !p.kills ? (q.hp <= 1 ? 2 : .4) : 0) - (p.it === 'piedade' && deads(S) >= 1 && q.hp <= 2 ? 2 : 0) + (p.it === 'infiel' && !(p.hz || []).includes(t) ? 1.6 : 0) - (p.it === 'fidelidade' && p.pa === t ? 5 : 0) + (p.it === 'interesseiro' && q.coins >= p.coins ? .8 : 0) - (veda(S, i, t) ? 6 : 0) + (S.obj === 'toxico' && (S.F.dm || []).includes(t + '>' + i) ? 2 * coo(S, i) : 0) - (q.hand.some(c => c.id === 'rosanegra') && q.hp <= 1 && p.hp <= 3 && rnd() < .3 ? 2 : 0); }
   function victim(S, i, l, d = 1) { return l.map(t => [t, want(S, i, t) + (S.p[t].hp <= d ? 2.5 + (S.obj === 'vontade' ? 3 : 0) : 0)]).sort((a, b) => b[1] - a[1])[0][0]; }
   function worth(S, i, id) {
     const p = S.p[i], o = others(S, i), mx = Math.max(...o.map(j => S.p[j].hp)), peace = S.obj === 'tregua' && !S.F.hit ? 3 * coo(S, i) : 0, kill = d => o.some(j => S.p[j].hp <= d) ? 2.5 : 0;
     switch (id) {
       case 'bruxa': return 3.1;
+      case 'cupido': return 2.7 + (p.it === 'infiel' ? 1 : 0); case 'amante': return 3.6 + (p.hp < 3 ? .8 : 0) - (p.hp <= 2 ? .5 : 0); case 'noiva': return 3 + (p.hp < 4 ? .8 : 0);
+      case 'abandonada': { const rv = o.filter(j => !veda(S, i, j) && ((p.dn || {})[j] ?? -1) >= (p.l0 || 0)); return 2.9 + (rv.length ? 1.9 : 0) + (rv.some(j => S.p[j].hp <= 2) ? 2.5 : kill(1 + p.blade)) + p.blade - peace; }
+      case 'cartaamor': return 3.5; case 'anel': return (p.hp < 4 ? 3.9 : 3.2) - (o.length < 2 ? 9 : 0); case 'ciumes': return p.ci ? 0 : 3.1 + o.length * .25; case 'rosanegra': return p.hp <= 3 ? 5 : 4.2;
       case 'vampiro': return 3.7 + kill(1 + p.blade) + (p.hp < 3 ? 1.5 : 0) + p.blade - peace; case 'papao': return p.hp > 1 ? 2.2 + kill(2 + p.blade) + (S.cujo <= 2 && !S.F.cdead ? 4 : 0) + p.ag - peace : -5;
       case 'dragao': { const k = o.filter(j => S.p[j].hp <= 1).length; return 4.6 + k * 2.4 + o.length * .4 + (k === o.length ? 12 : 0) + (S.cujo <= 1 && !S.F.cdead ? 3 : 0) - peace; }
-      case 'duende': { const k = o.filter(j => S.p[j].coins).length; return 1.5 + k * .85 - p.coins * .2 + (p.it === 'cobica' && p.coins < 6 ? 1.6 : 0); }
+      case 'duende': { const k = o.filter(j => S.p[j].coins).length; return 1.5 + k * .85 - p.coins * .2 + (p.it === 'cobica' && p.coins < 6 || p.it === 'interesseiro' ? 1.6 : 0) - (p.it === 'desapego' ? 1.2 : 0); }
       case 'mago': return 4.4; case 'sacerdote': return Math.max(p.hp < (p.it === 'vaidade' ? 6 : 3) ? 4.6 : 2.6, ...usadas(S, i).map(x => worth(S, i, x))); case 'necromante': return worth(S, i, effGrave(S)) + .3; case 'metamorfo': return 4;
       case 'lamina': return 3.2; case 'eclipse': return 1.2 + (Math.max(...o.map(j => S.p[j].hand.length)) - p.hand.length) * 1.6; case 'coracao': return p.it === 'martirio' && p.hp > 1 ? 2 : p.hp < 4 ? 5.4 : 4.2; case 'escudo': return (p.sh ? 1.5 : 3.7) + (p.hp < 3 ? 1.4 : 0); case 'ampulheta': return 4 + (p.ex ? -2 : 0) + kill(2); case 'ganancia': return 3.8;
       case 'duelo': return 4.4; case 'roleta': return p.hp > 1 ? 3 + o.length * .3 : .5; case 'mascara': return 3.8; case 'chantagem': return 3.8; case 'julgamento': return 4.2 + (p.hp > 1 ? .5 : -1); case 'volta': return S.p.some(q => q.dead) ? (S.seals.length < 2 ? 1.5 : .3) : 0;
@@ -543,7 +629,7 @@ const R = (() => {
       let best = null, bv = -99; for (const x of q.legal) { if (x.k === 'buy') continue; if (x.k === 'use' && C[x.id].c) continue;
         let v = 0;
         if (x.k === 'atk') { const d = 1 + me.blade; v = x.t === 'cujo' ? (S.cujo <= d ? 8 : 1.9 + (p.it === 'ruina' && !done(S, i) ? 1.8 : 0) + (S.obj === 'cacada' ? 3.2 * coo(S, i) : 0) + (S.cujo <= 4 ? 1.4 : 0)) : 1 + p.ag + want(S, i, x.t) * .55 - (S.round === 1 ? .8 : 0) + (S.p[x.t].hp <= d ? 2.6 + (S.obj === 'vontade' ? 2 : 0) : 0) + me.blade * 1.2 - (S.obj === 'tregua' && !S.F.hit ? 3 * coo(S, i) : 0); }
-        if (x.k === 'coin') v = 4.3 - me.coins * .55 + (p.it === 'cobica' && me.coins < 6 ? 1.2 + me.coins * .4 : 0); if (x.k === 'draw') v = me.hand.length < 3 ? 3.2 - me.hand.length * .5 : (1 - (me.hand.length - 3) * .5 + (p.it === 'obsessao' && me.hand.length < 4 ? 3.4 : 0));
+        if (x.k === 'coin') v = 4.3 - (p.it === 'desapego' && S.seals.length > 1 ? 4 : 0) + (p.it === 'interesseiro' ? 1.1 + (S.seals.length > 1 ? me.coins * .4 : 0) : 0) - me.coins * .55 + (p.it === 'cobica' && me.coins < 6 ? 1.2 + me.coins * .4 : 0); if (x.k === 'draw') v = me.hand.length < 3 ? 3.2 - me.hand.length * .5 : (1 - (me.hand.length - 3) * .5 + (p.it === 'obsessao' && me.hand.length < 4 ? 3.4 : 0));
         if (x.k === 'use') v = worth(S, i, x.id) - fast; if (x.k === 'buy') v = (x.id === 'volta' ? 3.4 : worth(S, i, x.id)) - C[x.id].c * .15 + 2.6 - fast - me.hand.filter(c => C[c.id].c).length * (p.it === 'segredos' ? .1 : 1.2) + (p.it === 'segredos' && !done(S, i) ? 1.5 : 0) - (p.it === 'cobica' && me.coins - C[x.id].c < 6 ? 1.4 : 0);
         if (S.obj === 'banquete' && x.k === 'use' && !(S.F.ab || []).includes(a)) v += 2.8 * coo(S, i);
         if (S.obj === 'discordia' && x.k === 'atk' && x.t !== 'cujo' && !(S.F.lost || []).includes(x.t)) v += 1.8 * coo(S, i);
@@ -552,9 +638,14 @@ const R = (() => {
     }
     const V = q.opts.map(o => o.v), pl = V.filter(v => typeof v === 'number');
     switch (q.key) {
-      case 'alvo': { const x = q.id; if (x === 'sacerdote') return pl.includes(i) ? i : pl[0]; if (x === 'volta') return any(V); if (x === 'troca') return q.i === i ? pl.sort((a, b) => S.p[b].hp - S.p[a].hp)[0] : any(V); if (x === 'papao' && V.includes('cujo') && q.i === i && (S.cujo <= 2 || S.obj === 'cacada' && rnd() < coo(S, i))) return 'cujo'; if (x === 'vampiro' && V.includes('cujo') && q.i === i && (S.cujo <= 1 || S.obj === 'cacada' && rnd() < coo(S, i) || S.obj === 'tregua' && !S.F.hit && rnd() < coo(S, i))) return 'cujo'; if (x === 'eclipse') return i; if (x === 'duelo') { const l = pl.filter(j => j !== i); return victim(S, i, l); } const l = pl.filter(j => j !== i); return l.length ? victim(S, i, l, x === 'papao' ? 2 : 1) : any(V); }
-      case 'alvo2': if (q.id === 'eclipse') return pl.sort((a, b) => S.p[b].hand.length - S.p[a].hand.length)[0]; { const l = pl.filter(j => j !== i); return l.length ? victim(S, i, l) : pl[0]; }
+      case 'alvo': { const x = q.id; if (x === 'sacerdote') return pl.includes(i) ? i : pl[0]; if (x === 'volta') return any(V); if (x === 'troca') return q.i === i ? pl.sort((a, b) => S.p[b].hp - S.p[a].hp)[0] : any(V); if (x === 'papao' && V.includes('cujo') && q.i === i && (S.cujo <= 2 || S.obj === 'cacada' && rnd() < coo(S, i))) return 'cujo'; if (x === 'vampiro' && V.includes('cujo') && q.i === i && (S.cujo <= 1 || S.obj === 'cacada' && rnd() < coo(S, i) || S.obj === 'tregua' && !S.F.hit && rnd() < coo(S, i))) return 'cujo'; if (x === 'eclipse') return i; if (x === 'noiva') return pl.filter(j => j !== i).sort((a, b) => S.p[b].hate[i] + p.hate[a] - S.p[a].hate[i] - p.hate[b])[0]; if (x === 'amante') return pl.filter(j => j !== i).sort((a, b) => p.hate[a] - p.hate[b] + nz(2))[0]; if (x === 'anel') return pl.sort((a, b) => S.p[b].hp + S.p[b].hate[i] - S.p[a].hp - S.p[a].hate[i])[0]; if (x === 'cartaamor') return pl.sort((a, b) => +(S.p[a].pub || (p.sei || []).includes(a)) - +(S.p[b].pub || (p.sei || []).includes(b)) || S.p[b].coins - S.p[a].coins)[0]; if (x === 'cupido') { const l = pl.filter(j => j !== i); return victim(S, i, l); } if (x === 'duelo') { const l = pl.filter(j => j !== i); return victim(S, i, l); } const l = pl.filter(j => j !== i); return l.length ? victim(S, i, l, x === 'papao' ? 2 : 1) : any(V); }
+      case 'alvo2': if (q.id === 'cupido') { const l = pl.filter(j => j !== i); return l.length ? victim(S, i, l) : pl[0]; } if (q.id === 'eclipse') return pl.sort((a, b) => S.p[b].hand.length - S.p[a].hand.length)[0]; { const l = pl.filter(j => j !== i); return l.length ? victim(S, i, l) : pl[0]; }
       case 'rolar': case 'renascer': return 1;
+      case 'encontro': { const e = S.p[q.ele], me = S.p[q.eu]; let r = .52 + (me.co - .6) * .5 - me.hate[q.ele] * .08 + (me.hp <= 2 ? .25 : 0) + (me.it === 'vaidade' ? .15 : 0) - (['cobica', 'interesseiro'].includes(me.it) ? .25 : 0) - (me.it === 'infiel' && !(me.hz || []).includes(q.ele) ? .3 : 0) - (e.hp <= 1 ? .3 : 0); return rnd() < r ? 'rosa' : 'espinho'; }
+      case 'carta': return p.it === 'desapego' ? 'paga' : p.pub ? 'mostra' : ['cobica', 'interesseiro'].includes(p.it) ? 'mostra' : rnd() < .5 ? 'paga' : 'mostra';
+      case 'par': { const l = pl.sort((a, b) => p.hate[a] - p.hate[b] + nz(.6)); return rnd() < .35 + coo(S, i) * .5 ? l.sort((a, b) => (a + i) % S.n - (b + i) % S.n)[0] : any(pl); }
+      case 'partido': return rnd() < coo(S, i) * .4 && p.hand.length <= 3 && p.it !== 'obsessao' ? pl.sort((a, b) => p.hate[a] - p.hate[b])[0] : null;
+      case 'adoracao': return p.hp <= 1 ? 0 : +(rnd() < .4 + coo(S, i) * .6);
       case 'sorte': { const b = S.shop.length ? Math.max(...S.shop.map(c => worth(S, i, c.id) + C[c.id].c * .3)) : 0; return p.hp <= 2 ? 'vida' : p.it === 'cobica' ? 'moedas' : p.it === 'vaidade' ? 'vida' : V.includes('loja') && (b > 4.6 || p.it === 'segredos') ? 'loja' : rnd() < .5 ? 'moedas' : 'vida'; }
       case 'premio': return V.sort((a, b) => { const f = u => { const c = S.shop.find(c => c.u === u); return worth(S, i, c.id) + C[c.id].c * .3; }; return f(b) - f(a); })[0];
       case 'espiar': return any(V); case 'copia': return V.sort((a, b) => worth(S, q.i, b) - worth(S, q.i, a))[0];
@@ -573,13 +664,13 @@ const R = (() => {
       case 'escolha': return victim(S, i, pl);
     } return any(V);
   }
-  return { C, O, J, I, done, create, run, bot, usable, alive, effGrave, ob, NAMES };
+  return { C, O, J, I, done, tem, veda, create, run, bot, usable, alive, effGrave, ob, NAMES };
 })();
 
 </script>
 <script>
 {
-const $=i=>document.getElementById(i),{C,O,J,I,done}=R,KEY='ocujo-',ld=k=>{try{return JSON.parse(localStorage.getItem(KEY+k))}catch{return null}},sv=(k,v)=>{try{localStorage.setItem(KEY+k,JSON.stringify(v))}catch{}};
+const $=i=>document.getElementById(i),{C,O,J,I,done,tem}=R,X={rosa:{n:'Rosa',t:'Duas rosas: os dois ganham 2 vidas. Se o outro puser espinho, você perde 1.'},espinho:{n:'Espinho',t:'Contra uma rosa: ganhe 3 moedas. Dois espinhos: os dois perdem 2 vidas.'}},EXP={2:'Espinhos e Rosas'},exs=()=>(opt.ex||[]).filter(k=>EXP[k]),KEY='ocujo-',ld=k=>{try{return JSON.parse(localStorage.getItem(KEY+k))}catch{return null}},sv=(k,v)=>{try{localStorage.setItem(KEY+k,JSON.stringify(v))}catch{}};
 let S=null,io=null,q=null,answer=null,sub=null,preT=null,opt={n:4,fast:0,snd:1,mus:1,al:1,vm:60,ve:60,...ld('opt')},skip=null,last=null,watch=false,A={},drag=null;
 opt.fast=ld('teste')?1:0; // um ritmo só
 if(opt.fast!==1)opt.fast=0;
@@ -587,14 +678,18 @@ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const HP='<svg class="ic" viewBox="0 0 24 24" aria-label="vidas"><path d="M12 21C3 15 1 9 4 5c3-3 7-1 8 2 1-3 5-5 8-2 3 4 1 10-8 16Z" fill="#c8452f" stroke="#0d0809" stroke-width="2"/></svg>',CO='<img class="ic coin" src="img/moeda.jpg" alt="moedas">',CA='<svg class="ic" viewBox="0 0 24 24" aria-label="cartas"><path d="M5 5l9-2 4 16-9 2Z" fill="#8a6a83" stroke="#e9e0cd" stroke-width="2"/></svg>';
 const FACE=['voce','zefa','bento','lurdes','tiao','caetana'],esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 let NM=R.NAMES,FC=FACE,NET=null;const nome=i=>i==='cujo'?'O Cujo':esc(NM[i]??'?');
-const tx=t=>String(t??'').replace(/⟦(\w+)\|(\d)\|(\d)⟧/g,(m,c,a,b)=>a==0||b==0?C[c].n:'uma carta').replace(/‹(\d)›/g,(m,i)=>nome(+i)).replace(/«(\d)»/g,(m,i)=>i==0?'você':nome(+i));
-const df=id=>C[id]||O[id]||I[id],nm=id=>df(id).n,lg=id=>nm(id).length>15?' lg':'';
+const tx=t=>String(t??'').replace(/⟦(\w+)\|(\d)\|(\d)⟧/g,(m,c,a,b)=>I[c]?(a==0||b==0?I[c].n:'só ele viu'):a==0||b==0?C[c].n:'uma carta').replace(/‹(\d)›/g,(m,i)=>nome(+i)).replace(/«(\d)»/g,(m,i)=>i==0?'você':nome(+i));
+const df=id=>C[id]||O[id]||I[id]||X[id],nm=id=>df(id).n,lg=id=>nm(id).length>15?' lg':'';
 const card=id=>`<span class="card${lg(id)}"><img src="img/${id}.jpg" alt="" draggable="false"><b>${nm(id)}</b>${C[id]?.c?`<i>${C[id].c}</i>`:''}</span>`;
 const full=(id,o=df(id))=>`<div class="full${o.n.length>15?' lg':''}"><img src="img/${id}.jpg" alt="" draggable="false"><b class="t">${o.n}</b><div>${o.s?`<em>${o.s}</em>`:''}<span>${o.t}</span></div>${o.c?`<i>${o.c}</i>`:''}</div>`;
 const die=(n,t='')=>`<i class="dd" role="img" aria-label="dado ${n}" style="--n:${n-1};${t}"></i>`;
 const ROT={1:[0,0],6:[0,180],2:[0,-90],5:[0,90],3:[-90,0],4:[90,0]},SIDE={1:'',6:'rotateY(180deg) ',2:'rotateY(90deg) ',5:'rotateY(-90deg) ',3:'rotateX(90deg) ',4:'rotateX(-90deg) '};
 const cube=()=>`<div class="cube">${[1,2,3,4,5,6].map(n=>die(n,`transform:${SIDE[n]}translateZ(33px)`)).join('')}</div>`;
-const modal=(h,c='')=>{$('ov').className=h?'on '+c:'';$('ov').firstElementChild.innerHTML=h||'';$('ov').scrollTop=0;zoom()};
+// sem palavra sozinha na última linha, em qualquer navegador: cola o fim da frase e o número na palavra seguinte
+const cola=t=>{t=t.replace(/(^|[\s(])(\d+) (?=[a-zà-ú])/g,'$1$2\u00a0');for(let k=0;k<3;k++){const m=/^([\s\S]*\S)[ \n]+(\S+)\s*$/.exec(t);if(!m||(k&&m[2].length>=(k>1?8:11)))break;t=m[1]+'\u00a0'+m[2]}return t};
+const orfa=el=>{if(!el)return;el.querySelectorAll('p,li,.q span,.full span,.xc span,td').forEach(e=>{const w=document.createTreeWalker(e,4),n=[];while(w.nextNode())if(w.currentNode.data.trim())n.push(w.currentNode);const u=n.pop();if(!u)return;const a=u.data;if(a.trim().includes(' ')&&a.trim().length>9)u.data=cola(a);else{const p=n.pop();if(p&&/\S\s+$/.test(p.data)&&!e.querySelector('br'))p.data=p.data.replace(/\s+$/,'\u00a0');else if(p&&/^\s/.test(a))u.data=a.replace(/^\s+/,'\u00a0')}})};
+for(const T of[C,O,I,X,J])for(const x of Object.values(T))if(x&&x.t)x.t=cola(x.t);
+const modal=(h,c='')=>{$('ov').className=h?'on '+c:'';$('ov').firstElementChild.innerHTML=h||'';h&&orfa($('ov'));$('ov').scrollTop=0;zoom()};
 
 // ---- som, feito na hora
 let ac=null,amb=null,mus=null,org=null,cm=null,ce=null;
@@ -673,7 +768,7 @@ function arrow(a,b){const P=$('ar').children;if(!a){for(const p of P)p.setAttrib
 const say=t=>{$('sub').innerHTML=t;$('sub').className='at on'};
 const rosto=p=>`<span class="rs" style="${p==='cujo'?'background:#4a2f2c url(img/ui_cujo.webp) 50% 33%/235% auto':`background-image:url(img/ui_${FC[p]}.jpg)`}"></span>`;
 function show(e){ // devolve quanto tempo a cena dura
- const sp=$('spot'),m=tx(e.m),F=opt.fast===1?.5:1,mid=[A.x,A.spot-30];let T=e.sang?3200:e.big?1900:e.slow?2100:1000;arrow();$('sub').className='at';sp.className='';sp.innerHTML='';
+ const sp=$('spot'),m=tco(e.m),F=opt.fast===1?.5:1,mid=[A.x,A.spot-30];let T=e.sang?3200:e.big?1900:e.slow?2100:1000;arrow();$('sub').className='at';sp.className='';sp.innerHTML='';
  if(e.noite&&!watch){cena();return opt.fast===1?1500:4600}
  const D=e.dice,wt=D?(e.fast?420:820)*F:0,cs=330*F,cn=e.count?e.count.length*cs:0,bigs=e.card||e.obj||e.j||D||e.big;
  if(e.cujo||e.j||e.cj){$('cj').classList.add('act');(e.cujo||e.cj)&&!e.sang&&sfx('cujo')}
@@ -721,9 +816,11 @@ function play(s){
 const jaC=t=>q&&q.t==='action'&&(q.as?'Você só escolhe a ação dele, não a compra.':S.p[0].br===S.round&&'Você já comprou neste turno.')||t;
 const legal=f=>q&&q.t==='action'?q.legal.find(f):null;
 const targets=()=>{if(!q)return null;if(sub==='atk')return q.legal.filter(a=>a.k==='atk').map(a=>({p:a.t,v:a}));if(q.opts&&q.opts.some(o=>o.p!=null))return q.opts.filter(o=>o.p!=null);return null};
-const VB={bruxa:'Amaldiçoar',vampiro:'Atacar',papao:'Atacar',sacerdote:'Curar',volta:'Reviver',chantagem:'Mandar',troca:'Trocar',eclipse:'Trocar',duelo:'Duelar',ceifador:'Atacar'},verb=()=>sub==='atk'?'Atacar':!q?'':{humano:'Passar',mascara:'Apontar',escolha:'Apontar',espiar:'Copiar',ganancia:'Roubar',voto:'Apontar'}[q.key]||VB[q.id]||'Escolher';
-const note=p=>p.dead?'morto':[p.skip?'perde o turno':'',p.blade?`lâmina +${p.blade}`:'',p.sh?'com escudo':'',S.dom!=null&&S.p[S.dom]===p?'domou o Cujo':'',p.ex?'+1 ação'.replace('1',p.ex):'',p.pub&&p!==S.p[0]?I[p.it].n:'',p.cu?'amaldiçoado':'',p.hij!=null?'marionete':''].filter(Boolean).join(', ');
+const VB={bruxa:'Amaldiçoar',vampiro:'Atacar',papao:'Atacar',sacerdote:'Curar',volta:'Reviver',chantagem:'Mandar',troca:'Trocar',eclipse:'Trocar',duelo:'Duelar',cupido:'Ligar',amante:'Encontrar',noiva:'Curar',abandonada:'Atacar',cartaamor:'Escrever',anel:'Noivar',ceifador:'Atacar'},verb=()=>sub==='atk'?'Atacar':!q?'':{humano:'Passar',mascara:'Apontar',escolha:'Apontar',espiar:'Copiar',ganancia:'Roubar',voto:'Apontar',par:'Apontar',partido:'Entregar'}[q.key]||VB[q.id]||'Escolher';
+const iNo=p=>S.p.indexOf(p),noivo=k=>{const l=S.p.length>2?(S.an||[]).filter(x=>x.a===k||x.b===k):[];return l.map(x=>`noivo de ${tx(`«${x.a===k?x.b:x.a}»`)} (${x.n})`)};
+const note=p=>p.dead?'morto':[...noivo(iNo(p)),S.li&&(S.li.a===iNo(p)||S.li.b===iNo(p))?'flechado':'',p.ci?'com ciúmes':'',(p.nb||[]).length?`não ataca ${p.nb.map(j=>tx(`«${j}»`)).join(' e ')}`:'',!p.pub&&p!==S.p[0]&&p.it&&(S.p[0].sei||[]).includes(iNo(p))?I[p.it].n+', só você sabe':'',p.skip?'perde o turno':'',p.blade?`lâmina +${p.blade}`:'',p.sh?'com escudo':'',S.dom!=null&&S.p[S.dom]===p?'domou o Cujo':'',p.ex?'+1 ação'.replace('1',p.ex):'',p.pub&&p!==S.p[0]?I[p.it].n:'',p.cu?'amaldiçoado':'',p.hij!=null?'marionete':''].filter(Boolean).join(', ');
 const set=(e,h)=>{if(e._h!==h){e._h=h;e.innerHTML=h;return 1}};
+const tco=t=>cola(tx(t));
 function draw(){
  if(!S||!A.w)return;const T=targets(),can=p=>!!T&&T.some(o=>o.p===p),me=S.p[0],act=!!legal(a=>1)&&sub!=='atk',cur=S.ph==='turn'?(S.start+S.i-1+S.n)%S.n:-1;
  $('game').classList.toggle('noite',!!S.F.nt);for(const k of[1,2,3])$('game').classList.toggle('s'+k,Math.min(3,S.seals.length)===k);NET&&setTimeout(tique,0);$('hud').innerHTML=`<span>${NET?`Sala ${NET.code}, r`:'R'}odada ${S.round}${S.round%3===0&&!A.p?', Noite da Sorte':''}</span><span aria-label="${S.seals.length} de 3 selos">Selos ${S.seals.length}/3${NET?' <b class="tt"></b>':''}</span>`;{const pr=S.seals.length>=3&&!S.end,mt=S.fallen||S.p.some(p=>p.dead);$('sg').className=pr?'on':'';set($('sg'),mt?(S.round>(S.rt||0)?'O Ritual começou. <b>Última rodada!</b>':'O Ritual começou. <b>Falta 1 rodada!</b>'):'O ritual pede sangue. <b>Alguém precisa morrer</b>')}set($('bs'),`<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9.5v5h3.5L12 18.5v-13L7.500 9.500Z" fill="currentColor"/>${opt.snd?'<path d="M15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/>':'<path d="M16 9.500l5 5M21 9.500l-5 5"/>'}</svg>`);$('bs').setAttribute('aria-label','Som');
@@ -752,11 +849,12 @@ function hand(){const as=q&&q.t==='action'?q.as:0,own=S.p[as],H=$('hand'),n=own.
   const ok=legal(a=>a.k==='use'&&a.u===c.u);e.className='hc'+(q&&q.t==='action'&&!sub?(ok?' ok':' off'):'')+(drag&&drag.e===e?' drag':'')});old.forEach(e=>e.remove())}
 function prompt(){const P=$('pr');if(!q||(q.t==='action'&&sub!=='atk')){P.className='';P.innerHTML='';return}
  const T=targets()||[],o=sub==='atk'?[{l:'Voltar',bk:1}]:q.opts.filter(o=>o.p==null),t=sub==='atk'?'Atacar quem?':tx(q.title),cs=o.some(x=>x.card),k=t.indexOf('. '),h=k>0?t.slice(0,k+1):t,p=k>0?t.slice(k+2):'',my=S.p[0];
- const cid=sub==='atk'||q.dm?null:{humano:'humano',bruxa:'bruxa',penitencia:'sacerdote',mascara:'mascara',renascer:'volta',ganancia:'ganancia'}[q.key]||(['alvo','alvo2','espiar'].includes(q.key)&&C[q.id]?q.id:null);
+ const cid=sub==='atk'||q.dm?null:{humano:'humano',bruxa:'bruxa',penitencia:'sacerdote',mascara:'mascara',renascer:'volta',ganancia:'ganancia',carta:'cartaamor'}[q.key]||(['alvo','alvo2','espiar'].includes(q.key)&&C[q.id]?q.id:null);
  const lb=x=>q.key==='humano'&&x.v===null?(my.hp<=q.n?'Aceitar o dano e morrer':`Aceitar e ficar com ${my.hp-q.n} ${my.hp-q.n>1?'vidas':'vida'}`):tx(x.l);
  const chip=(x,i)=>`<button class="ch" data-t="${i}" aria-label="${verb()} ${x.p==='cujo'?'o Cujo':nome(x.p)}"><span style="${x.p==='cujo'?'background:#4a2f2c url(img/ui_cujo.webp) 50% 33%/235% auto':`background-image:url(img/ui_${FC[x.p]}.jpg)`}"></span><b>${x.p==='cujo'?'O Cujo':nome(x.p)}</b>${x.p==='cujo'?`${HP} ${S.cujo}`:S.p[x.p].dead?'morto':`${HP} ${S.p[x.p].hp}`}</button>`;
  const rl=sub!=='atk'&&q.key==='rolar',GR=sub==='atk'?{}:{duelo:{vida:'coracao',carta:'m_baralho'},sorte:{moedas:'cobica',vida:'juramento',loja:'ganancia'},confissao:{1:'confissao',0:'segredos'},renascer:{1:'volta',0:'vontade'},ganancia:{null:'m_baralho'},humano:{null:'martirio'},escolha:{null:'dilacerar'}}[q.key]||{},op=(x,i)=>{const g=!x.bk&&GR[x.v];return g?`<button class="op" data-i="${i}"><u class="${g[1]==='_'?'m':''}" style="background-image:url(img/${g}.jpg)"></u>${lb(x)}</button>`:`<button class="btn ${x.v===null||x.v===0||x.bk?'c':''}" data-i="${i}">${lb(x)}</button>`};
  P.innerHTML=rl?`<div class="bj"><h3>${h}</h3>${p?`<p>${p}</p>`:''}<button class="dt" data-i="0" aria-label="Rolar o dado">${cube()}</button>${/acontece/.test(p)?seis():''}<span class="dc">Toque no dado para rolar</span></div>`:`<div class="bd2">${cid&&!cs?full(cid):''}<div class="cl"><h3>${h}</h3>${p?`<p>${p}</p>`:''}${T.length?`<div class="o">${T.map(chip).join('')}</div>`:''}${o.length?`<div class="o">${o.map((x,i)=>x.card?`<button data-i="${i}" aria-label="${x.l}">${full(x.card)}</button>`:op(x,i)).join('')}</div>`:''}</div></div>`;P.className='on'+(rl?' dado':'');
+ orfa(P);
  P.style.top=(A.p?A.h*.51:A.h*.55)+'px';if(q.key==='humano'&&q.by!=null)arrow(pos(q.by),pos(0));
  P.querySelectorAll('[data-i]').forEach(e=>e.onclick=()=>{const x=o[+e.dataset.i];arrow();if(x.bk){sub=null;draw()}else if(rl&&!calm){const f=answer;P.querySelectorAll('[data-i]').forEach(b=>b.disabled=true);e.classList.add('sk');e.animate([{transform:'none',opacity:1},{transform:'translateY(-46px) scale(1.12)',opacity:1,offset:.6},{transform:'translate(-120px,-70px) scale(.7)',opacity:0}],{duration:330,fill:'forwards',easing:'ease-in'});setTimeout(()=>answer===f&&f(x.v),330)}else answer(x.v)});
  P.querySelectorAll('[data-t]').forEach(e=>{const x=T[+e.dataset.t];e.onclick=()=>{arrow();hit(x.p)};e.onpointerenter=v=>v.pointerType==='mouse'&&arrow(pos(0),pos(x.p));e.onpointerleave=()=>q&&q.key==='humano'&&q.by!=null?arrow(pos(q.by),pos(0)):arrow()})}
@@ -795,21 +893,24 @@ function som(b){const re=()=>som(b),fx=(k,n)=>`<div class="vol"><label for="v_${
 $('bk').onclick=()=>{wake();todas(()=>modal(''))};$('bh').onclick=()=>hist(()=>modal(''));function hist(b){modal(livro('',`<h2>Histórico</h2><p class="cap">Tudo o que aconteceu nesta partida, do mais novo pro mais antigo.</p><div class="fo"><button id="ok">Voltar</button></div>`,`<div class="hi">${S.log.slice().reverse().map(m=>`<p>${tx(m)}</p>`).join('')}</div>`));$('ok').onclick=b}$('bm').onclick=()=>menu();
 function detail(id,act,fn,w){modal(`${full(id)}${w?`<p>${w}</p>`:''}<div class="row">${act?`<button class="btn" id="go">${act}</button>`:''}<button class="btn c" id="ok">Voltar</button></div>`);$('ok').onclick=()=>modal('');if(act)$('go').onclick=()=>{modal('');fn()}}
 const itT=(i,k=S.p[i].it)=>I[k].t+(i===0&&I[k].who?` É ${nome(I[k].who(S,0))}.`:'');
-const itLivro=(p,b)=>{const k=S.p[0].it;return livro('gu',`<h2>Sua intenção secreta</h2>${p}<div class="gr gv" style="background-image:url(img/segredos.jpg)"></div><div class="fo"></div>`,`<div class="be"><div class="gr" style="background-image:url(img/${k}.jpg)"></div><h2>${I[k].n}</h2><p>${tx(itT(0))}</p></div><div class="fo"><span></span><button class="go" id="ok">${b}</button></div>`)};
-$('it').onclick=()=>{modal(itLivro('<p class="cap">Se o Ritual acontecer, você só vence vivo e com ela cumprida.</p><p>No Pacto de Sangue, ela não importa.</p>','Entendi'));$('ok').onclick=()=>modal('')};
-const G1=()=>{const k=Object.keys(C).filter(i=>!C[i].off),m=(o,ks)=>ks.map(i=>[i,o[i]]);return [['Personagens',m(C,k.filter(i=>!C[i].c))],['Especiais',m(C,k.filter(i=>C[i].c))],['Objetivos',m(O,Object.keys(O))],['Intenções',m(I,Object.keys(I))],['O Cujo',J.slice(1).map(j=>[j.id,j])],['Resumo',0]]};
+const itCarta=(x,b,v=1)=>{const k=S.p[0].it;return `<div class="itc"><h2>Sua intenção secreta</h2><div class="vira${v?'':' ja'}"><div class="vf"><img src="img/verso_intencao.jpg" alt=""></div><div class="vd">${full(k,{...I[k],t:tx(itT(0))})}</div></div><p>${x}</p><button class="btn" id="ok">${b}</button></div>`};
+const guarda=()=>{modal('');fly(card(S.p[0].it),[A.x,A.h*.45],[A.it[0],A.it[1]-20],{s0:1.9,s1:.75,ms:520,arc:30,o1:.2});sfx('card')};
+$('it').onclick=()=>{modal(itCarta('No Ritual, vence quem estiver <b>vivo</b> e com ela <b>cumprida</b>.','Voltar',0),'int');$('ok').onclick=()=>modal('')};
+const G1=(x=0,xs=[])=>{const f=T=>Object.keys(T).filter(i=>!T[i].off&&((T[i].x||0)===x||!x&&xs.includes(T[i].x))).sort((a,b)=>(T[a].x||0)-(T[b].x||0)),k=f(C),m=(o,ks)=>ks.map(i=>[i,o[i]]);return [['Personagens',m(C,k.filter(i=>!C[i].c))],['Especiais',m(C,k.filter(i=>C[i].c))],['Objetivos',m(O,f(O))],['Intenções',m(I,f(I))],...(x?[]:[['O Cujo',J.slice(1).map(j=>[j.id,j])],['Resumo',0]])]};
 const lg2=matchMedia('(min-aspect-ratio:85/100)');lg2.onchange=()=>{if(document.querySelector('#ov.on .bt')&&todas.re)todas.re()};
-function todas(b,a=0,n=0){const G=G1(),g=G[a][1],W=lg2.matches,go=(x,y)=>{todas(b,x,y);sfx('card')},tb=(u,v)=>`<div class="cp" role="tablist">${G.map((g,i)=>i<u||i>=v?'':`<button role="tab" data-tb="${i}" aria-selected="${i===a}">${g[0]}</button>`).join('')}</div>`,cp=W?tb(0,3):tb(0,6),cp2=W?tb(3,6):'',be=k=>{if(!g[k])return'<div class="be"></div>';const [id,c]=g[k];return `<div class="be"><div class="gr" style="background-image:url(img/${id}.jpg)"></div><h2>${c.n}</h2>${c.s?`<em>${c.s}</em>`:''}<p>${c.t}</p><small>${c.c?`Custa ${c.c} moedas`:a===4?`Quando sai ${k+1} no dado`:''}</small></div>`},fe='<div class="fo"><button id="ok">Voltar</button></div>';
- todas.re=()=>todas(b,a,n);
- if(g&&W){const N=g.length,h=N/2,pag=x=>N>6?`<div class="gt">${x.map(([id,c])=>`<button class="q" data-q="${id}"><u style="background-image:url(img/${id}.jpg)">${c.c?`<i>${c.c}</i>`:''}</u><b${c.n.length>15?' class="lo"':''}>${c.n}</b><span>${c.t}</span></button>`).join('')}</div>`:ls('gg',...x.map(([id,c])=>ln(ar(id),`${J.findIndex(j=>j&&j.id===id)}. ${c.n}`,c.t)));
-  modal(livro('bt du',`${cp}${pag(g.slice(0,h))}<div class="fo"><button id="ok">Voltar</button></div>`,`${cp2}${pag(g.slice(h))}`));
-  document.querySelectorAll('[data-q]').forEach(e=>e.onclick=()=>{modal(`${full(e.dataset.q)}<div class="row"><button class="btn c" id="ok">Voltar</button></div>`);$('ok').onclick=()=>todas(b,a);sfx('card')})}
- else if(g){const N=g.length;modal(livro('bt',`${cp}<div class="nm" style="grid-template-rows:repeat(${Math.ceil(N/2)},auto)">${g.map((x,i)=>`<button data-n="${i}" ${i===n?'aria-current="true"':''}>${x[1].n}</button>`).join('')}</div>${fe}`,
+function alinha(){const G=[...document.querySelectorAll('#ov .g8')];if(!G.length)return;for(const z of[1,.95,.9,.85,.8]){G.forEach(g=>{g.style.gridTemplateRows='';g.style.fontSize=z+'em'});const L=[];G.forEach(g=>[...g.children].forEach((c,i)=>{const k=i>>1,h=Math.max(...[...c.children].map(e=>e.offsetTop+e.offsetHeight))-Math.min(...[...c.children].map(e=>e.offsetTop))+3;L[k]=Math.max(L[k]||0,h)}));const H=Math.min(...G.map(g=>g.clientHeight)),gp=parseFloat(getComputedStyle(G[0]).rowGap)||0,s=L.reduce((a,b)=>a+b,0)+gp*(L.length-1),f=Math.max(0,(H-s-8)/L.length);G.forEach(g=>g.style.gridTemplateRows=L.map(h=>h+f+'px').join(' '));if(s<=H)break}}
+addEventListener('resize',alinha);
+function todas(b,a=0,n=0,x=0){const xs=S&&S.ex&&!$('game').classList.contains('menu')?S.ex:Object.keys(EXP).map(Number),G=G1(x,xs),g=G[a][1],W=lg2.matches,go=(u,y)=>{todas(b,u,y,x);sfx('card')},ot=!x&&g&&g.some(c=>c[1].x)?`<em class="lx">${xs.map(k=>EXP[k]).join(' e ')}</em>`:'',tb=(u,v)=>`<div class="cp" role="tablist">${G.map((g,i)=>i<u||i>=v?'':`<button role="tab" data-tb="${i}" aria-selected="${i===a}">${g[0]}</button>`).join('')}</div>`,cp=W?tb(0,x?2:3):tb(0,6),cp2=W?tb(x?2:3,6):'',be=k=>{if(!g[k])return'<div class="be"></div>';const [id,c]=g[k];return `<div class="be"><div class="gr" style="background-image:url(img/${id}.jpg)"></div><h2>${c.n}</h2>${c.s?`<em>${c.s}</em>`:''}<p>${c.t}</p><small>${c.c?`Custa ${c.c} moedas`:a===4?`Quando sai ${k+1} no dado`:''}</small></div>`},fe='<div class="fo"><button id="ok">Voltar</button></div>';
+ todas.re=()=>todas(b,a,n,x);const x0=x;
+ if(g&&W){const N=g.length,h=ot?Math.ceil(N/4)*2:N/2,pag=x=>N>6?`<div class="gt${ot?' g8':''}">${x.map(([id,c])=>`<button class="q${ot&&c.x?' nv':''}" data-q="${id}"><u style="background-image:url(img/${id}.jpg)">${c.c?`<i>${c.c}</i>`:''}</u><b${c.n.length>(ot?12:15)?' class="lo"':''}>${c.n}</b><span>${c.t}</span></button>`).join('')}</div>`:ls(x0?'gg xx':'gg',...x.map(([id,c])=>ln(ar(id),x0?c.n:`${J.findIndex(j=>j&&j.id===id)}. ${c.n}`,(c.c?`<b>${c.c} moedas.</b> `:'')+c.t)));
+  modal(livro('bt du',`${cp}${pag(g.slice(0,h))}<div class="fo"><button id="ok">Voltar</button>${ot}</div>`,`${cp2}${pag(g.slice(h))}`));alinha();
+  document.querySelectorAll('[data-q]').forEach(e=>e.onclick=()=>{modal(`${full(e.dataset.q)}<div class="row"><button class="btn c" id="ok">Voltar</button></div>`);$('ok').onclick=()=>todas(b,a,0,x);sfx('card')})}
+ else if(g){const N=g.length;modal(livro('bt'+(N>12?' mt':''),`${cp}<div class="nm" style="grid-template-rows:repeat(${Math.ceil(N/2)},auto)">${g.map((x,i)=>`<button data-n="${i}" ${!x0&&x[1].x?'class="nv" ':''}${i===n?'aria-current="true"':''}>${x[1].n}</button>`).join('')}</div>${fe}`,
   `${be(n)}<div class="fo"><button id="px" ${n?'':'disabled'}>Anterior</button><span>${n+1} de ${N}</span><button id="nx" ${n<N-1?'':'disabled'}>Próxima</button></div>`));
   document.querySelectorAll('[data-n]').forEach(e=>e.onclick=()=>go(a,+e.dataset.n));$('px').onclick=()=>go(a,n-1);$('nx').onclick=()=>go(a,n+1)}
  else modal(livro('bt',`${cp}<div class="rz3"><div><h3>Pacto de Sangue</h3><p>Seja o <b>único vivo</b>.</p></div><div><h3>Ritual</h3><p><b>3 selos</b> e <b>1 morto</b>. Uma rodada depois do 3º selo, vence quem está vivo e com a <b>intenção</b> cumprida.</p></div></div>${fe}`,
   `${cp2}<div class="rz3"><div><h3>No seu turno, faça 1 ação</h3><p>Atacar, pegar 2 moedas, pegar 1 carta ou usar um personagem.</p><p>Comprar e usar especiais <b>não gasta a ação</b>. Só 1 compra por turno.</p></div><div><h3>A rodada</h3><ol><li><b>Objetivo:</b> abre um novo.</li><li><b>Turnos:</b> cada um joga.</li><li><b>O Cujo ataca</b> alguém.</li><li><b>Selo:</b> cumpriram o objetivo? O grupo ganha 1.</li></ol></div><p>A cada 3 rodadas tem <b>Noite da Sorte</b>: o maior dado ganha um prêmio.</p></div>`));
- $('ok').onclick=b;document.querySelectorAll('[data-tb]').forEach(e=>e.onclick=()=>go(+e.dataset.tb,0))}
+ $('ok').onclick=b;document.querySelectorAll('[data-tb]').forEach(e=>e.onclick=()=>go(+e.dataset.tb,0));}
 function cujoInfo(){how(()=>modal(''),'',6)}
 const ln=(im,t,x)=>`<div class="ln">${im}<div><h3>${t}</h3><p>${x}</p></div></div>`,ar=id=>`<u style="background-image:url(img/${id}.jpg)"></u>`,ob=f=>`<u class="o" style="background-image:url(img/${f})"></u>`,ls=(c,...x)=>`<div class="ls ${c}">${x.join('')}</div>`;
 const GUIA=[
@@ -827,8 +928,19 @@ const seg=(k,v)=>`<span class="seg">${v.map(x=>`<button data-k="${k}" data-v="${
 function segs(re){document.querySelectorAll('.seg button').forEach(e=>e.onclick=()=>{opt[e.dataset.k]=+e.dataset.v;sv('opt',opt);trilha();re()})}
 function menu(){modal(`<h2>Pausa</h2><div class="mn" style="${A.p?'max-width:270px':''}">${mc('ok','partida','Voltar','',-1.5)}${mc('mc','livro','Manual','',1)}${mc('ms','alaude','Som','',-1)}${mc('nw','porta','Sair','',1.6)}</div>`);segs(menu);$('ok').onclick=()=>modal('');$('ms').onclick=()=>som(menu);$('mc').onclick=()=>todas(menu);let k=0;$('nw').onclick=()=>{if(!k++){$('nw').firstChild.textContent='Sair mesmo?';return}if(NET)NET.sair();else{io.stop=true;io.tr||sv('save',null)}title()}}
 const mc=(id,im,t,c,r)=>`<button id="${id}" class="${c}" style="background-image:url(img/m_${im}.jpg);--r:${r}deg"><b>${t}</b></button>`;
-function title(){const s=ld('save');$('game').classList.add('menu');clear();$('pr').className='';draw();modal(`<div class="lv su"><div class="e"><h1>O Cujo</h1><p class="cap">O mundo está acabando, e vocês se juntam para despertar uma divindade antiga, a única que pode salvar tudo. O Cujo não vai deixar.</p><div class="jg"><span class="seg">${FACE.slice(0,6).map((f,i)=>`<button data-k="n" data-v="${Math.max(3,i+1)}" class="${i<opt.n?'':'no'}" style="background-image:url(img/ui_${f}.jpg)" aria-label="${Math.max(3,i+1)} jogadores"></button>`).join('')}</span><b>${opt.n} jogadores</b></div></div><div class="d"><h2>Sumário</h2>${[s&&['ct','Continuar'],['st','Nova partida'],WEB&&['on','Jogar online'],['hw','Como jogar'],['tc','Cartas'],['sm','Som']].filter(Boolean).map(([k,t],i)=>`<button id="${k}" data-p="${['I','II','III','IV','V','VI'][i]}">${t}<i></i></button>`).join('')}</div></div>`,'ti');segs(title);$('st').onclick=()=>{if(opt.tr)begin();else{opt.tr=1;sv('opt',opt);wake();treino(begin)}};if(WEB)$('on').onclick=()=>online();$('hw').onclick=()=>{wake();treino(title)};$('sm').onclick=()=>{wake();som(title)};$('tc').onclick=()=>todas(title);if(s)$('ct').onclick=()=>{modal('');play(s)}}
-function begin(){if(io)io.stop=true;const s=S=R.create(opt.n);q=null;$('pls').innerHTML='';$('hand').innerHTML='';measure();draw();modal(itLivro(`<p class="cap">Só você sabe disso. Os outros também têm uma, sorteada entre ${S.n>3?12:10}.</p><p>Se o Ritual acontecer, vence só quem estiver vivo e com a intenção cumprida.</p>`,'Começar'));$('ok').onclick=()=>{modal('');play(s)}}
+function title(){const s=ld('save');$('game').classList.add('menu');clear();$('pr').className='';draw();modal(`<div class="lv su"><div class="e"><h1>O Cujo</h1><p class="cap">O mundo está acabando, e vocês se juntam para despertar uma divindade antiga, a única que pode salvar tudo. O Cujo não vai deixar.</p><div class="gvm" style="background-image:url(img/cacada.jpg)"></div></div><div class="d"><h2>Sumário</h2>${[s&&['ct','Continuar'],['st','Nova partida'],WEB&&['on','Jogar online'],['hw','Como jogar'],['tc','Cartas'],['sm','Som']].filter(Boolean).map(([k,t],i)=>`<button id="${k}" data-p="${['I','II','III','IV','V','VI','VII'][i]}">${t}<i></i></button>`).join('')}</div></div>`,'ti');segs(title);$('st').onclick=()=>{wake();nova()};if(WEB)$('on').onclick=()=>online();$('hw').onclick=()=>{wake();treino(title)};$('sm').onclick=()=>{wake();som(title)};$('tc').onclick=()=>todas(title);if(s)$('ct').onclick=()=>{modal('');play(s)}}
+function begin(){if(io)io.stop=true;const s=S=R.create(opt.n,5,exs());q=null;$('game').classList.remove('menu');$('pls').innerHTML='';$('hand').innerHTML='';measure();draw();modal(itCarta('Só você sabe. No Ritual, vence quem estiver <b>vivo</b> e com ela <b>cumprida</b>.','Começar'),'int');setTimeout(()=>sfx('card'),calm?0:650);$('ok').onclick=()=>{guarda();play(s)}}
+const XN={1:'A morte não é nada',2:'Espinhos e Rosas',3:'Caçadores e Feras'},
+XT={1:'Quem morre continua jogando, como fantasma.',2:'Encontros, noivados e muito ciúme. 32 cartas novas, mesmas regras.',3:'Outro jeito de jogar, bem mais sangrento, com as mãos abertas.'},
+XP={1:[['zumbi','Zumbi','Infecta alguém, que perde vida aos poucos.'],['coveiro','Coveiro','Troca cartas com um jogador ou com o Cujo.'],['poltergeist','Poltergeist','Faz alguém mostrar a mão e rouba moedas.'],['mumia','Múmia','Protege alguém de todo dano.']],
+2:[['cupido','Cupido','Liga dois jogadores: o dano em um acerta o outro.'],['amante','Amante','Rosa ou espinho: confie ou traia.'],['noiva','Noiva','Cura outro jogador, que não pode te atacar.'],['abandonada','Abandonada','Bate mais forte em quem te feriu.']],
+3:[['carniceiro','Carniceiro','Bate mais forte a cada uso.'],['mercenario','Mercenário','Paga moedas para causar dano.'],['quimera','Quimera','Ataca dois jogadores ou se defende.'],['basilisco','Basilisco','Quem ele olha perde o próximo turno.']]};
+opt.ex=[];
+function nova(v=0){const on=k=>exs().includes(k),re=()=>nova(v),es=exs(),nm=es.map(k=>XN[k]).join(' e ');modal(livro('nvp',`<h2>Nova partida</h2><div class="jg"><span class="seg">${FACE.slice(0,6).map((f,i)=>`<button data-k="n" data-v="${Math.max(3,i+1)}" class="${i<opt.n?'':'no'}" style="background-image:url(img/ui_${f}.jpg)" aria-label="${Math.max(3,i+1)} jogadores"></button>`).join('')}</span><b>${opt.n} jogadores</b></div><div class="gr gv" style="background-image:url(img/discordia.jpg)"></div><p class="cq">${es.length?'Jogo base com '+nm:'Só o jogo base'}</p><div class="fo"><button id="vt">${v?'Fechar livro':'Voltar'}</button></div>`,
+  v?`<h2>${XN[v]}</h2><p>${XT[v]}</p><div class="ls xp">${XP[v].map(c=>`<div class="ln"><u style="background-image:url(img/${c[0]}.jpg)"></u><div><h3>${c[1]}</h3><p>${c[2]}</p></div></div>`).join('')}</div><div class="xb">${EXP[v]?`<button class="us" id="xu">${on(v)?'Jogar sem ela':'Jogar com ela'}</button><button id="xc">Ver todas as cartas</button>`:'<i>Ainda não dá para jogar.</i>'}</div><div class="fo"><span></span><button class="go" id="ok">Começar</button></div>`
+  :`<h2>Expansões</h2><div class="est">${[2,1,3].map(k=>`<button data-on="${k}" class="${EXP[k]?'':'em'}${on(k)?' vai':''}" ${EXP[k]?'':'disabled '}aria-label="${XN[k]}${on(k)?', na partida':EXP[k]?'':', em breve'}"><img src="img/x${k}.jpg" alt=""></button>`).join('')}</div><div class="est eb">${[2,1,3].map(k=>`<i>${EXP[k]?'':'Em breve'}</i>`).join('')}</div><div class="xd">${es.length?`<h3>${nm}</h3><p>Na partida. Toque no livro para ver as cartas ou tirar.</p>`:'<p>Opcional. Toque no livro para ver as cartas.</p>'}</div><div class="fo"><span></span><button class="go" id="ok">Começar</button></div>`));
+ segs(re);$('vt').onclick=v?()=>{sfx('card');nova()}:title;$('ok').onclick=()=>{if(opt.tr)begin();else{opt.tr=1;sv('opt',opt);treino(begin)}};document.querySelectorAll('[data-on]').forEach(e=>e.onclick=()=>{sfx('card');nova(+e.dataset.on)});if($('xu')){$('xu').onclick=()=>{troca(v);sfx('card');nova()};$('xc').onclick=()=>todas(()=>nova(v),0,0,v)}}
+const troca=k=>{opt.ex=exs().includes(k)?exs().filter(x=>x!==k):[...exs(),k];sv('opt',opt)};
 const MAIS=['Mais causou dano','Mais tomou dano','Mais gastou moedas','Mais ganhou moedas'];
 const destaques=()=>`<div class="ls fi dq">${MAIS.map((t,k)=>{const v=S.p.map(p=>p.st?p.st[k]:0),m=Math.max(...v),g=m?v.flatMap((x,i)=>x===m?[i]:[]):[],n=g.length;return `<div class="ln">${n?rosto(g[0]):'<span></span>'}<div><strong>${m}</strong><h3>${n?n===2?`${nome(g[0])} e ${nome(g[1])}`:nome(g[0])+(n>2?` e mais ${n-1}`:''):'Ninguém'}</h3><p>${t}</p></div></div>`}).join('')}</div>`;
 const tdq=()=>S.end.sr?'Destaques da série':'Destaques';
@@ -845,7 +957,7 @@ function treino(fim){if(io)io.stop=true;const me=io={stop:false,tr:1};NM=R.NAMES
  const caixa=()=>{let a=null;for(const c of[].concat(alvo||[])){const e=document.querySelector(c),b=e&&e.getBoundingClientRect();if(b&&b.width)a=a?{l:Math.min(a.l,b.left),t:Math.min(a.t,b.top),r:Math.max(a.r,b.right),b:Math.max(a.b,b.bottom)}:{l:b.left,t:b.top,r:b.right,b:b.bottom}}return a};
  const roda=()=>{if(me.stop||$('game').classList.contains('menu')){if(!me.stop)sai();else[H,K,B].forEach(e=>e.remove());return}const v=B._on&&!$('ov').classList.contains('on');B.hidden=!v;H.hidden=!v;K.hidden=!v||!B._t;if(v){const a=caixa(),W=innerWidth,Z=innerHeight,w=B.offsetWidth,h=B.offsetHeight,pr=alvo==='#pr .bj'||alvo==='#pr';H.className=a&&!pr?'':'no';if(a){const m=6;Object.assign(H.style,{left:a.l-m+'px',top:a.t-m+'px',width:a.r-a.l+2*m+'px',height:a.b-a.t+2*m+'px'})}
    let y=a?(a.b+16+h<Z-6?a.b+16:a.t-16-h>4?a.t-16-h:a.t>Z-a.b?4:Z-h-4):Z*.5-h/2,x=a?(a.l+a.r)/2-w/2:W/2-w/2;B.style.left=Math.max(6,Math.min(W-w-6,x))+'px';B.style.top=y+'px'}raf=requestAnimationFrame(roda)};
- const dica=(t,al,toque)=>{alvo=al;n++;B.innerHTML=`<div>${t}</div><div class="r"><button>Pular</button><span>${Math.min(n,TOT)} de ${TOT}</span><span>${toque?'Toque para seguir':'Sua vez'}</span></div>`;B.querySelector('button').onclick=()=>{sai();fim()};B._on=1;B._t=toque;sfx('card')},some=()=>{B._on=0};
+ const dica=(t,al,toque)=>{alvo=al;n++;B.innerHTML=`<div>${cola(t)}</div><div class="r"><button>Pular</button><span>${Math.min(n,TOT)} de ${TOT}</span><span>${toque?'Toque para seguir':'Sua vez'}</span></div>`;B.querySelector('button').onclick=()=>{sai();fim()};B._on=1;B._t=toque;sfx('card')},some=()=>{B._on=0};
  const le=(t,al)=>me.stop?never2():new Promise(r=>{dica(t,al,1);const f=()=>{removeEventListener('keydown',k);K.onclick=null;some();r()},k=e=>{(e.key===' '||e.key==='Enter')&&!$('ov').className&&f()};setTimeout(()=>{K.onclick=f;addEventListener('keydown',k)},250)});
  const faz=async(t,al,x)=>{if(me.stop)return never2();const p=local(x);dica(t,al,0);const v=await p;some();return me.stop?never2():v};
  const fx=async e=>{if(me.stop)return never2();s.log.push(e.m);draw();const t=show(e);await new Promise(r=>{skip=r;setTimeout(r,t)});skip=null;if(me.stop)return never2();feed();clear()};
@@ -887,10 +999,10 @@ const lib=()=>window.Peer?Promise.resolve():new Promise((ok,no)=>{const e=docume
 
 // --- o que cada cadeira vê
 function giro(me,n){const g=j=>typeof j==='number'?(j-me+n)%n:j;
- const t=m=>m==null?m:String(m).replace(/⟦(\w+)\|(\d)\|(\d)⟧/g,(x,c,a,b)=>+a===me||+b===me?C[c].n:'uma carta').replace(/([‹«])(\d)/g,(x,a,b)=>a+g(+b));return{g,t}}
+ const t=m=>m==null?m:String(m).replace(/⟦(\w+)\|(\d)\|(\d)⟧/g,(x,c,a,b)=>I[c]&&!C[c]?(+a===me||+b===me?I[c].n:'só ele viu'):+a===me||+b===me?C[c].n:'uma carta').replace(/([‹«])(\d)/g,(x,a,b)=>a+g(+b));return{g,t}}
 function vista(S,me,as){const n=S.n,{g,t}=giro(me,n),o=JSON.parse(JSON.stringify({...S,deck:null,sdeck:null,odeck:null}));
- o.deck=[];o.sdeck=[];o.odeck=[];o.start=g(o.start);o.roller=g(o.roller);o.mask=null;o.dom=g(o.dom);o.log=S.log.slice(-40).map(t);if(o.end)o.end.p=o.end.p.map(g);
- o.p=o.p.map((_,j)=>{const k=(j+me)%n,p=o.p[k];p.n=`‹${j}›`;p.hij=g(p.hij);p.hate=[];if(k!==me&&!S.end){if(!p.pub)p.it=null;if(k!==as)p.hand=p.hand.map(c=>({u:c.u,id:null}))}return p});return o}
+ o.deck=[];o.sdeck=[];o.odeck=[];o.start=g(o.start);o.roller=g(o.roller);o.mask=null;o.dom=g(o.dom);o.log=S.log.slice(-40).map(t);if(o.end)o.end.p=o.end.p.map(g);if(o.li)o.li={by:g(o.li.by),a:g(o.li.a),b:g(o.li.b)};if(o.an)o.an=o.an.map(x=>({a:g(x.a),b:g(x.b),n:x.n}));
+ o.p=o.p.map((_,j)=>{const k=(j+me)%n,p=o.p[k];p.n=`‹${j}›`;p.hij=g(p.hij);p.hate=[];p.dn=null;p.pa=g(p.pa);if(p.hz)p.hz=p.hz.map(g);if(p.nb)p.nb=p.nb.map(g);const sb=(S.p[me].sei||[]).includes(k);if(p.sei)p.sei=k===me?p.sei.map(g):[];if(k!==me&&!S.end){if(!p.pub&&!sb)p.it=null;if(k!==as)p.hand=p.hand.map(c=>({u:c.u,id:null}))}return p});return o}
 function vEv(e,me,n){const {g,t}=giro(me,n),o={...e};for(const k of['a','b','hurt','heal','die','turn','by','ro'])if(o[k]!=null)o[k]=g(o[k]);for(const k of['luck','win','count'])if(o[k])o[k]=o[k].map(g);for(const k of['m','lb','o'])if(o[k])o[k]=t(o[k]);return o}
 function vQ(x,me,n){const {g,t}=giro(me,n),{ev,o,...r}=x;if(x.t==='action')return{...r,as:g(x.as),legal:x.legal.map(l=>l.t!=null?{...l,t:g(l.t)}:l)};return{...r,by:g(x.by),title:t(x.title),opts:x.opts.map(o=>({...o,l:t(o.l),p:g(o.p),v:o.p!=null?g(o.v):o.v}))}}
 const chave=l=>[l.k,l.u,l.t,l.x].join('|');
@@ -908,8 +1020,8 @@ async function anfitriao(meu){
  const asDe=i=>{for(const x of N.pend.values())if(x.i===i&&x.x.t==='action')return x.x.as},lista=()=>N.seats.map(s=>({nome:s.nome}));
  const espera=()=>{const w=[...N.pend.values()];todos((s,i)=>{const {g}=giro(i,S.n);return{t:'w',w:w.filter(x=>x.i!==i).map(x=>[g(x.i),x.fim-Date.now()]),s:vista(S,i,asDe(i))}})};
  const pede=(s,i)=>{for(const [k,x] of N.pend)if(x.i===i)env(s,{t:'q',k,r:x.fim-Date.now(),x:vQ(x.x,i,S.n),s:vista(S,i,asDe(i))})};
- const sala=()=>todos((s,i)=>({t:'sala',l:lista(),n:N.vagas,me:i,al:N.al}));
- N.tela=()=>{if(!N.on)telaSala(lista(),N.vagas,0,N.al)};
+ const sala=()=>todos((s,i)=>({t:'sala',l:lista(),n:N.vagas,me:i,al:N.al,ex:exs()}));
+ N.tela=()=>{if(!N.on)telaSala(lista(),N.vagas,0,N.al,exs())};
  const some=s=>{if(!s||s.bot||s.off)return;if(N.on)s.off=1;else{N.seats=N.seats.filter(x=>x!==s);N.tela();sala()}};
  p.on('connection',c=>{let s=null;c.on('data',m=>{if(!m||typeof m!=='object')return;
    if(m.t==='oi'){s=N.seats.find(x=>x.id===m.id&&!x.bot);if(!s){if(N.on||N.seats.length>=6){try{c.send({t:'nao',m:N.on?'andamento':'cheia'})}catch{}setTimeout(()=>c.close(),800);return}
@@ -943,7 +1055,7 @@ async function anfitriao(meu){
  N.vai=()=>{const livres=R.NAMES.slice(1).filter(b=>!N.seats.some(s=>s.nome.toLowerCase()===b.toLowerCase()));while(N.seats.length<N.vagas)N.seats.push({nome:livres.shift(),bot:1});
   N.pts=N.seats.map(()=>0);N.st=null;N.j=0;N.parte()};
  N.outra=()=>{if(N.al<2||N.placar&&N.placar.c!=null){N.pts=N.seats.map(()=>0);N.st=null;N.j=0}N.parte()};
- N.parte=()=>{if(io)io.stop=true;N.on=true;N.j++;N.placar=N.pl(0);N.pend.clear();const s=S=R.create(N.seats.length),g=++N.g;poe(lista(),0);mesa();todos((x,i)=>({t:'jogo',nova:1,l:lista(),me:i,s:vista(S,i),pl:N.pl(i)}));sorteio();setTimeout(()=>{if(NET===N&&N.g===g&&N.on)play(s)},7000)};
+ N.parte=()=>{if(io)io.stop=true;N.on=true;N.j++;N.placar=N.pl(0);N.pend.clear();const s=S=R.create(N.seats.length,5,exs()),g=++N.g;poe(lista(),0);mesa();todos((x,i)=>({t:'jogo',nova:1,l:lista(),me:i,s:vista(S,i),pl:N.pl(i)}));sorteio();setTimeout(()=>{if(NET===N&&N.g===g&&N.on)play(s)},7000)};
  NET=N;N.tela()}
 const junta=a=>a.slice(0,3).map(nome).join(', ')+(a.length>3?'...':'');
 
@@ -958,7 +1070,7 @@ async function convidado(meu,code){
  function recebe(m){if(fora||!m)return;vi=Date.now();tent=0;
   if(m.t==='b')return;if(m.t==='nao')return cai('Não deu para entrar',m.m==='cheia'?'A sala está cheia.':'A partida já começou. Peça para avisarem quando acabar.');
   if(m.t==='fim')return cai('A sala fechou','Quem criou a sala saiu.');
-  if(m.t==='sala'){N.jog=false;N.fila=[];N.w=[];if(q)solta();telaSala(m.l,m.n,m.me,m.al);return}
+  if(m.t==='sala'){N.jog=false;N.fila=[];N.w=[];if(q)solta();telaSala(m.l,m.n,m.me,m.al,m.ex||[]);return}
   if(m.t==='jogo'){N.fila=[];N.w=[];N.kq=null;N.g=(N.g||0)+1;S=m.s;N.placar=m.pl;poe(m.l,m.me);io={stop:true};N.jog=true;mesa();if(m.nova)sorteio();else{modal('');if(S.end)finish()}return}
   if(!N.jog)return;m.em=Date.now();N.fila.push(m);roda()}
  async function roda(){if(rodando)return;rodando=true;let g=N.g;const vivo=()=>NET===N&&N.jog&&N.g===g;
@@ -982,16 +1094,16 @@ let ultT=null,alvoT=0,cheio=60;function tique(){const p=NET&&NET.prazo&&S&&!S.en
 // --- telas da sala
 const ERRO={nada:'Não achei essa sala. Confira o código. Ela só existe enquanto quem criou está com o jogo aberto.',rede:'Não consegui conectar. Confira a internet e tente de novo.',ocupada:'Tente de novo.'};
 function aviso(t,m){title();modal(livro('gu',`<h2>${t}</h2><p class="cap">${m}</p><div class="fo"><button id="ok">Voltar</button></div>`,'<div class="be"><div class="gr" style="background-image:url(img/segredos.jpg)"></div></div>'));$('ok').onclick=()=>title()}
-function sorteio(){const P=NET.placar;modal(itLivro(`<p class="cap" id="si">Só você sabe disso. A partida já vai começar.</p>${P.al>1?`<p><b>Partida ${P.j}.</b> Vence quem ganhar ${P.al} primeiro.</p>`:''}`,'Entendi'));const el=$('ok');el.onclick=()=>modal('');setTimeout(()=>{if($('ok')===el)modal('')},6800)}
+function sorteio(){const P=NET.placar;modal(itCarta(`Só você sabe. A partida já vai começar.${P.al>1?`<br><b>Partida ${P.j}.</b> Vence quem ganhar ${P.al} primeiro.`:''}`,'Entendi'),'int');setTimeout(()=>sfx('card'),calm?0:650);const el=$('ok');el.onclick=()=>guarda();setTimeout(()=>{if($('ok')===el)guarda()},6800)}
 function online(cod){modal(livro('onl2',`<h2>Jogar online</h2><div class="ab"><label for="nn">Seu nome</label><input id="nn" type="text" maxlength="12" autocomplete="off" value="${esc(ld('nome')||'')}" placeholder="Escreva aqui"></div><div class="ab"><p>Crie uma sala e mande o código para os amigos.</p><button class="btn" id="cr">Criar sala</button></div><div class="fo"><button id="ok">Voltar</button></div>`,`<h2>Já tem um código?</h2><div class="ab"><label for="cc">Código da sala</label><input id="cc" type="text" maxlength="4" autocomplete="off" autocapitalize="characters" value="${esc(cod||ses('sala')||'')}" placeholder="ABCD"><button class="btn b" id="en">Entrar</button></div><p id="er" role="alert"></p>`));
  let indo=false;$('ok').onclick=()=>{if(!indo)title()};
  const vai=async(f,b,t)=>{if(indo)return;wake();const nm=$('nn').value.trim();if(!nm){$('er').textContent='Escreva seu nome primeiro.';$('nn').focus();return}sv('nome',nm);indo=true;const tt=b.textContent;b.textContent=t;$('er').textContent='';try{await f(nm)}catch(e){console.warn(e);if($('er')){$('er').textContent=ERRO[e.message]||ERRO.rede;b.textContent=tt}}indo=false};
  $('cr').onclick=()=>vai(anfitriao,$('cr'),'Criando...');$('en').onclick=()=>{const c=$('cc').value.trim().toUpperCase();if(c.length!==4){$('er').textContent='O código tem 4 letras.';return}vai(n=>convidado(n,c),$('en'),'Entrando...')};$('cc').onkeydown=e=>{if(e.key==='Enter')$('en').click()}}
 const placarHtml=()=>{const P=NET.placar;if(!P||P.al<2)return'';return`${P.c!=null?`<p class="camp">${P.c?`${nome(P.c)} venceu a série!`:'Você venceu a série!'}</p>`:`<p>Vence quem ganhar <b>${P.al}</b> primeiro.</p>`}`};
 function fimOnline(){const P=NET.placar,fim=!P||P.al<2||P.c!=null,a=$('ag'),h=$('ho');if(NET.host){a.textContent=fim?(P&&P.al>1?'Nova série':'Jogar outra'):'Próxima partida';a.onclick=()=>NET.outra();const b=document.createElement('button');b.textContent='Sala';b.onclick=()=>NET.lobby();a.after(b)}else{a.textContent='Esperando a próxima';a.disabled=true}h.textContent='Sair';h.onclick=()=>{NET.sair();title()}}
-function telaSala(l,vagas,eu,al){const host=NET.host,link=location.protocol.startsWith('http')?location.href.split('#')[0]+'#sala-'+NET.code.toLowerCase():'';$('game').classList.add('menu');clear();$('pr').className='';
- modal(livro('sala',`<h2>Sala</h2><div class="cod">${esc(NET.code)}</div>${host?`<button class="btn b" id="cp">${link?'Copiar convite':'Copiar código'}</button><div class="ab"><div class="rg"><label>Lugares</label><span class="seg">${[3,4,5,6].map(x=>`<button data-vg="${x}" aria-pressed="${x===vagas}" ${x<l.length?'disabled':''}>${x}</button>`).join('')}</span></div><div class="rg"><label>Vence quem ganhar</label><span class="seg">${[1,3,5,8].map(x=>`<button data-al="${x}" aria-pressed="${x===al}">${x}</button>`).join('')}</span></div></div>`:`<p class="cap">Esperando quem criou a sala começar.</p>${al>1?`<p>Vence quem ganhar <b>${al}</b> partidas primeiro.</p>`:''}`}<div class="fo"><button id="sx">Sair da sala</button></div>`,`<h2>Na mesa</h2><div class="vg">${Array.from({length:vagas},(_,i)=>{const s=l[i];return`<div class="${s?'':'vz'}"><span class="rs" style="background-image:url(img/ui_${FACE[i]}.jpg)"></span><b>${s?esc(s.nome):'Vaga'}</b><small>${s?(i===eu?'você':'na sala'):'ou um bot'}</small></div>`}).join('')}</div>${host?'<div class="fo"><span></span><button class="go" id="ok">Começar</button></div>':''}`));
- $('sx').onclick=()=>{NET&&NET.sair();title()};if(!host)return;$('ok').onclick=()=>NET.vai();document.querySelectorAll('[data-vg]').forEach(e=>e.onclick=()=>NET.vaga(+e.dataset.vg));document.querySelectorAll('[data-al]').forEach(e=>e.onclick=()=>NET.serie(+e.dataset.al));$('cp').onclick=async()=>{const t=link||NET.code;try{await navigator.clipboard.writeText(t);$('cp').textContent='Copiado!'}catch{$('cp').textContent=t}}}
+function telaSala(l,vagas,eu,al,ex=[]){const host=NET.host,link=location.protocol.startsWith('http')?location.href.split('#')[0]+'#sala-'+NET.code.toLowerCase():'';$('game').classList.add('menu');clear();$('pr').className='';
+ modal(livro('sala',`<h2>Sala</h2><div class="cod">${esc(NET.code)}</div>${host?`<button class="btn b" id="cp">${link?'Copiar convite':'Copiar código'}</button><div class="ab"><div class="rg"><label>Lugares</label><span class="seg">${[3,4,5,6].map(x=>`<button data-vg="${x}" aria-pressed="${x===vagas}" ${x<l.length?'disabled':''}>${x}</button>`).join('')}</span></div><div class="rg"><label>Vence quem ganhar</label><span class="seg">${[1,3,5,8].map(x=>`<button data-al="${x}" aria-pressed="${x===al}">${x}</button>`).join('')}</span></div><div class="rg"><label>Espinhos e Rosas</label><span class="seg">${[1,0].map(x=>`<button data-xp="${x}" aria-pressed="${ex.includes(2)===!!x}">${x?'Sim':'Não'}</button>`).join('')}</span></div></div>`:`<p class="cap">Esperando quem criou a sala começar.</p>${al>1?`<p>Vence quem ganhar <b>${al}</b> partidas primeiro.</p>`:''}${ex.length?`<p>Com a expansão <b>${ex.map(k=>EXP[k]).filter(Boolean).join(' e ')}</b>.</p>`:''}`}<div class="fo"><button id="sx">Sair da sala</button></div>`,`<h2>Na mesa</h2><div class="vg">${Array.from({length:vagas},(_,i)=>{const s=l[i];return`<div class="${s?'':'vz'}"><span class="rs" style="background-image:url(img/ui_${FACE[i]}.jpg)"></span><b>${s?esc(s.nome):'Vaga'}</b><small>${s?(i===eu?'você':'na sala'):'ou um bot'}</small></div>`}).join('')}</div>${host?'<div class="fo"><span></span><button class="go" id="ok">Começar</button></div>':''}`));
+ $('sx').onclick=()=>{NET&&NET.sair();title()};if(!host)return;$('ok').onclick=()=>NET.vai();document.querySelectorAll('[data-vg]').forEach(e=>e.onclick=()=>NET.vaga(+e.dataset.vg));document.querySelectorAll('[data-xp]').forEach(e=>e.onclick=()=>{if(exs().includes(2)!==!!+e.dataset.xp)troca(2);NET.serie(NET.al)});document.querySelectorAll('[data-al]').forEach(e=>e.onclick=()=>NET.serie(+e.dataset.al));$('cp').onclick=async()=>{const t=link||NET.code;try{await navigator.clipboard.writeText(t);$('cp').textContent='Copiado!'}catch{$('cp').textContent=t}}}
 addEventListener('pagehide',e=>{if(NET&&!e.persisted)NET.sair()});
 addEventListener('beforeunload',e=>{if(NET&&NET.host)e.preventDefault()});
 
