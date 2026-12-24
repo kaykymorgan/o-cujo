@@ -1,6 +1,9 @@
 {
   "name": "o-cujo",
+  "main": "./servidor.js",
   "compatibility_date": "2026-11-01",
-  "assets": { "directory": "./site" },
+  "assets": { "directory": "./site", "binding": "ASSETS", "run_worker_first": ["/sala/*"] },
+  "durable_objects": { "bindings": [{ "name": "SALA", "class_name": "Sala" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Sala"] }],
   "previews": {}
 }

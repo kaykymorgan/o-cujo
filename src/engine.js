@@ -25,36 +25,36 @@ const R = (() => {
     basilisco: { x: 3, n: 'Basilisco', s: 'Olhar', t: 'Um jogador perde o próximo turno. Não pode ser a mesma pessoa duas vezes seguidas.' },
     // expansão 2: Espinhos e Rosas
     cupido: { x: 2, n: 'Cupido', s: 'Flecha', t: 'Ligue dois jogadores até seu próximo turno. O dano em um acerta o outro também.' },
-    amante: { x: 2, n: 'Amante', s: 'Encontro', t: 'Você e alguém escolhem em segredo: rosa ou espinho.' },
+    amante: { x: 2, n: 'Amante', s: 'Encontro', t: 'Escolham em segredo. Duas rosas: +2 vidas para os dois. Dois espinhos: os dois perdem 2. Só um espinho: ele ganha 3 moedas, e a rosa perde 1 vida.' },
     noiva: { x: 2, n: 'Noiva', s: 'Buquê', t: 'Cure 1 vida de outro jogador. Ele não pode te atacar até seu próximo turno.' },
     abandonada: { x: 2, n: 'Abandonada', s: 'Rancor', t: 'Cause 1 de dano. Se a pessoa te causou dano desde seu último turno, cause 2.' },
-    lamina: { n: 'Lâmina Amaldiçoada', c: 2, t: 'Seu próximo ataque causa +1 de dano.' },
-    eclipse: { n: 'Eclipse', c: 2, t: 'Escolha dois jogadores. Eles trocam de mão.' },
-    coracao: { n: 'Coração Roubado', c: 2, t: 'Ganhe 1 vida. Não há limite.' },
-    escudo: { n: 'Escudo do Cavaleiro', c: 3, t: 'O próximo ataque ou habilidade de outro jogador contra você falha.' },
-    ampulheta: { n: 'Ampulheta', c: 3, t: 'Neste turno, faça 2 ações.' },
-    ganancia: { n: 'Ganância', c: 3, t: 'Escolha: puxe 2 personagens ou roube 1 carta da mão de alguém.' },
-    duelo: { n: 'Duelo', c: 3, t: 'Escolha dois jogadores, pode ser você. Os dois jogam o dado. O maior decide: o outro perde 1 carta ou 1 vida.' },
-    roleta: { n: 'Roleta do Diabo', c: 3, t: 'O dado roda a mesa, começando por você. O primeiro a tirar 1 perde 1 vida.' },
-    mascara: { n: 'Máscara do Cujo', c: 3, t: 'Na próxima vez que o Cujo agir, você escolhe o alvo.' },
-    chantagem: { n: 'Marionete', c: 4, t: 'Escolha um jogador. Você decide a próxima ação dele.' },
-    julgamento: { n: 'Julgamento', c: 4, off: 1, t: 'No 3, todos apontam para alguém. O mais votado perde 1 vida. No empate, todos os empatados perdem.' },
-    volta: { n: 'Volta do Além', c: 4, t: 'Reviva um morto com 1 vida e 1 personagem. Pode ser você mesmo, se comprou a carta antes de morrer.' },
-    troca: { n: 'Troca de Corpos', c: 5, t: 'Troque sua quantidade de vidas com a de outro jogador.' },
-    cabeca: { x: 3, n: 'Cabeça a Prêmio', c: 2, t: 'Escolha um jogador. Quem matar ele ganha 5 moedas.' },
-    sanguebesta: { x: 3, n: 'Sangue de Besta', c: 3, t: 'Vire Besta até o seu próximo turno, com qualquer vida.' },
-    torniquete: { x: 3, n: 'Torniquete', c: 3, t: 'Se for morrer nesta rodada, fique com 1 vida.' },
-    arena: { x: 3, n: 'Arena', c: 4, t: 'Dois jogadores rolam o dado. O menor perde 1 vida. Repita até um virar Besta ou morrer.' },
-    banho: { x: 3, n: 'Banho de Sangue', c: 4, t: 'Todos perdem 1 vida, inclusive você.' },
-    isca: { x: 3, n: 'Isca', c: 5, t: 'Até o seu próximo turno, todo ataque precisa ser em quem você escolher.' },
-    tabua: { x: 1, n: 'Tábua dos Espíritos', c: 3, t: 'Olhe em segredo a intenção de um jogador. Se alguém já morreu, olhe a de dois.' },
-    sino: { x: 1, n: 'Sino Fúnebre', c: 3, t: 'O Cujo ataca agora. Role os dois dados, como no fim da rodada.' },
-    enterrado: { x: 1, n: 'Enterrado Vivo', c: 3, t: 'Escolha um jogador. No próximo turno, ele não pode usar cartas.' },
-    velorio: { x: 1, n: 'Velório', c: 4, t: 'Todos os outros jogadores descartam 1 carta, à escolha deles.' },
-    cartaamor: { x: 2, n: 'Carta de Amor', c: 2, t: 'Escolha um jogador. Ele te mostra a intenção em segredo ou te dá 2 moedas.' },
-    anel: { x: 2, n: 'Anel de Noivado', c: 3, t: 'Escolha um jogador e role o dado. Por esse número de rodadas, um não causa dano no outro.' },
-    ciumes: { x: 2, n: 'Ciúmes', c: 3, t: 'Até seu próximo turno, sempre que alguém ganhar vida, você ganha 1 também.' },
-    rosanegra: { x: 2, n: 'Rosa Negra', c: 4, re: 1, t: 'Guarde na mão. Se alguém te matar, essa pessoa perde 3 vidas.' }
+    lamina: { n: 'Lâmina Amaldiçoada', c: 3, t: 'Seu próximo ataque causa +1 de dano.' },
+    eclipse: { n: 'Eclipse', c: 3, t: 'Escolha dois jogadores. Eles trocam de mão.' },
+    coracao: { n: 'Coração Roubado', c: 3, t: 'Ganhe 1 vida. Não há limite.' },
+    escudo: { n: 'Escudo do Cavaleiro', c: 4, t: 'O próximo ataque ou habilidade de outro jogador contra você falha.' },
+    ampulheta: { n: 'Ampulheta', c: 4, t: 'Neste turno, faça 2 ações.' },
+    ganancia: { n: 'Ganância', c: 4, t: 'Escolha: puxe 2 personagens ou roube 1 carta da mão de alguém.' },
+    duelo: { n: 'Duelo', c: 4, t: 'Escolha dois jogadores, pode ser você. Os dois jogam o dado. O maior decide: o outro perde 1 carta ou 1 vida.' },
+    roleta: { n: 'Roleta do Diabo', c: 4, t: 'O dado roda a mesa, começando por você. O primeiro a tirar 1 perde 1 vida.' },
+    mascara: { n: 'Máscara do Cujo', c: 4, t: 'Na próxima vez que o Cujo agir, você escolhe o alvo.' },
+    chantagem: { n: 'Marionete', c: 5, t: 'Escolha um jogador. Você decide a próxima ação dele.' },
+    julgamento: { n: 'Julgamento', c: 5, off: 1, t: 'No 3, todos apontam para alguém. O mais votado perde 1 vida. No empate, todos os empatados perdem.' },
+    volta: { n: 'Volta do Além', c: 5, t: 'Reviva um morto com 1 vida e 1 personagem. Pode ser você mesmo, se comprou a carta antes de morrer.' },
+    troca: { n: 'Troca de Corpos', c: 6, t: 'Troque sua quantidade de vidas com a de outro jogador.' },
+    cabeca: { x: 3, n: 'Cabeça a Prêmio', c: 3, t: 'Escolha um jogador. Quem matar ele ganha 5 moedas.' },
+    sanguebesta: { x: 3, n: 'Sangue de Besta', c: 4, t: 'Vire Besta até o seu próximo turno, com qualquer vida.' },
+    torniquete: { x: 3, n: 'Torniquete', c: 4, t: 'Se for morrer nesta rodada, fique com 1 vida.' },
+    arena: { x: 3, n: 'Arena', c: 5, t: 'Dois jogadores rolam o dado. O menor perde 1 vida. Repita até um virar Besta ou morrer.' },
+    banho: { x: 3, n: 'Banho de Sangue', c: 5, t: 'Todos perdem 1 vida, inclusive você.' },
+    isca: { x: 3, n: 'Isca', c: 6, t: 'Até o seu próximo turno, todo ataque precisa ser em quem você escolher.' },
+    tabua: { x: 1, n: 'Tábua dos Espíritos', c: 4, t: 'Olhe em segredo a intenção de um jogador. Se alguém já morreu, olhe a de dois.' },
+    sino: { x: 1, n: 'Sino Fúnebre', c: 4, t: 'O Cujo ataca agora. Role os dois dados, como no fim da rodada.' },
+    enterrado: { x: 1, n: 'Enterrado Vivo', c: 4, t: 'Escolha um jogador. No próximo turno, ele não pode usar cartas.' },
+    velorio: { x: 1, n: 'Velório', c: 5, t: 'Todos os outros jogadores descartam 1 carta, à escolha deles.' },
+    cartaamor: { x: 2, n: 'Carta de Amor', c: 3, t: 'Escolha um jogador. Ele te mostra a intenção em segredo ou te dá 2 moedas.' },
+    anel: { x: 2, n: 'Anel de Noivado', c: 4, t: 'Escolha um jogador e role o dado. Por esse número de rodadas, um não causa dano no outro.' },
+    ciumes: { x: 2, n: 'Ciúmes', c: 4, t: 'Até seu próximo turno, sempre que alguém ganhar vida, você ganha 1 também.' },
+    rosanegra: { x: 2, n: 'Rosa Negra', c: 5, re: 1, t: 'Guarde na mão. Se alguém te matar, essa pessoa perde 3 vidas.' }
   };
   const O = {
     oferenda: { n: 'Oferenda', t: 'Todos os vivos precisam sacrificar 1 carta. Se alguém se recusar, falha.' },
@@ -122,7 +122,7 @@ const R = (() => {
     heresia: { n: 'Heresia', t: 'Pelo menos 2 objetivos da rodada precisam ter falhado.', f: S => (S.fails || 0) >= 2 },
     ruina: { n: 'Ruína', t: 'O Cujo precisa ter perdido pelo menos 5 vidas, ou já ter morrido.', f: S => !!S.ck || S.cujo <= S.cujoMax - 5 },
     martirio: { n: 'Martírio', t: 'Termine com 2 vidas ou menos.', f: (S, i) => S.p[i].hp <= 2 },
-    obsessao: { n: 'Obsessão', t: 'Termine com 4 cartas ou mais na mão.', f: (S, i) => S.p[i].hand.length >= 4 },
+    obsessao: { n: 'Obsessão', t: 'Termine com 6 cartas ou mais na mão.', f: (S, i) => S.p[i].hand.length >= 6 },
     piedade: { n: 'Piedade', t: 'Precisa haver mais vivos do que mortos.', f: S => deads(S) < S.n - deads(S) },
     alfa: { x: 3, n: 'Alfa', t: 'Termine com uma carta combinada na mão.', f: (S, i) => S.p[i].hand.some(c => c.k) },
     purosangue: { x: 3, n: 'Puro Sangue', t: 'Termine com 3 personagens ou mais na mão, todos do mesmo lado.', f: (S, i) => { const h = S.p[i].hand.filter(c => !C[c.id].c).flatMap(c => c.k ? [c, c.k] : [c]); return h.length >= 3 && new Set(h.map(c => CB[c.id].l)).size === 1; } },
@@ -138,7 +138,7 @@ const R = (() => {
     infiel: { x: 2, n: 'Infiel', t: 'Cause dano em todos os outros jogadores. Com 6 na mesa, bastam 4.', f: (S, i) => (S.p[i].hz || []).length >= Math.min(S.n - 1, 4) },
     fidelidade: { x: 2, n: 'Fidelidade', t: 'O primeiro jogador que você atacou precisa terminar vivo.', f: (S, i) => S.p[i].pa != null && !S.p[S.p[i].pa].dead },
     interesseiro: { x: 2, n: 'Interesseiro', t: 'Termine com mais moedas que todos os outros.', f: (S, i) => S.p.every((q, j) => j === i || q.coins < S.p[i].coins) },
-    desapego: { x: 2, n: 'Desapego', t: 'Termine sem nenhum especial na mão e sem moedas.', f: (S, i) => !S.p[i].coins && !S.p[i].hand.some(c => C[c.id].c) }
+    desapego: { x: 2, n: 'Desapego', t: 'Nenhum outro jogador vivo pode ter menos moedas que você.', f: (S, i) => S.p.every((q, j) => j === i || q.dead || q.coins >= S.p[i].coins) }
   };
   const done = (S, i) => !S.p[i].it || !!I[S.p[i].it].f(S, i);
   const tem = (T, ex) => Object.keys(T).filter(k => !T[k].off && (!T[k].x || ex.includes(T[k].x)));
@@ -149,7 +149,7 @@ const R = (() => {
     const CHAR = tem(C, ex).filter(i => !C[i].c), SPEC = tem(C, ex).filter(i => C[i].c);
     const S = { v: 1, u: 0, n, round: 1, ph: 'obj', i: 0, start: 0, roller: 0, seals: [], cujo: n + 2, cujoMax: n + 2, log: [], end: null, mask: null, F: {}, ex: [...ex] };
     const mk = id => ({ u: ++S.u, id });
-    S.deck = shuf(CHAR.flatMap(id => Array.from({ length: C[id].rare ? 1 : (C[id].q || 4) + (id === 'sacerdote' && ex.includes(1) ? 2 : 0) }).map(() => mk(id)))); S.sdeck = shuf(SPEC.flatMap(id => [mk(id), mk(id)]));
+    S.deck = shuf(CHAR.flatMap(id => Array.from({ length: C[id].rare ? 1 : (C[id].q || 4) + (id === 'sacerdote' && ex.includes(1) ? 2 : 0) }).map(() => mk(id)))); S.ba = S.deck.map(c => c.id); S.sdeck = shuf(SPEC.flatMap(id => [mk(id), mk(id)]));
     S.odeck = shuf(tem(O, ex)); S.grave = S.deck.splice(0, 4); S.shop = S.sdeck.splice(0, 3); S.obj = null;
     S.p = Array.from({ length: n }, (_, i) => ({ n: `‹${i}›`, hp, hand: S.deck.splice(0, ex.includes(3) ? 4 : 3), coins: 1, dead: false, blade: 0, skip: 0, hij: null, hate: Array(n).fill(0), ag: .6 + rnd() * .8, co: .3 + rnd() * .7, kills: 0, st: [0, 0, 0, 0] }));
     const its = shuf(tem(I, ex).filter(k => n > 3 || !['massacre', 'piedade'].includes(k))); S.p.forEach((p, i) => p.it = its[i]); S.fails = 0;
@@ -191,7 +191,8 @@ const R = (() => {
   // intenções que este jogador ainda não conhece
   const ocultas = (S, i) => S.p.map((_, j) => j).filter(j => j !== i && S.p[j].it && !S.p[j].pub && !(S.p[i].sei || []).includes(j));
   // Penitência: cartas que os outros usaram nesta rodada
-  const usadas = (S, i) => [...new Set((S.F.cards || []).filter(c => c.by !== i && c.id !== 'sacerdote').map(c => c.id))].filter(id => usable(S, i, id));
+  const MAO = 8; // limite de cartas na mão, contando os especiais
+  const usadas = (S, i) => [...new Set((S.F.cards || []).filter(c => c.by !== i && c.id !== 'sacerdote' && c.id !== 'ampulheta').map(c => c.id))].filter(id => usable(S, i, id));
 
   async function run(S, io) { while (!S.end) { io.save && io.save(S); await step(S, io); } io.save && io.save(S); return S; }
 
@@ -208,7 +209,9 @@ const R = (() => {
     }
     const roll = () => 1 + ri(6), P = i => S.p[i], over = () => !!S.end;
 
-    function drawChar(i, n = 1) { while (n-- > 0) { if (!S.deck.length) S.deck = shuf(S.grave.splice(0)); const c = S.deck.pop(); if (!c) return; P(i).hand.push(c); } }
+    // baralho e cemitério vazios: entra um baralho novo
+    function repor() { if (S.deck.length) return; S.deck = shuf(S.grave.splice(0)); if (!S.deck.length && S.ba) S.deck = shuf(S.ba.map(id => ({ u: ++S.u, id }))); }
+    function drawChar(i, n = 1) { while (n-- > 0) { repor(); const c = S.deck.pop(); if (!c) return; P(i).hand.push(c); } }
     const bury = c => { if (c.k) { const k = c.k; delete c.k; bury(k); } delete c.f; return enterra(c); }, enterra = c => C[c.id].c ? S.sdeck.unshift(c) : S.grave.push(c);
     function check(fim) { // fim: a rodada acabou, e só aí o Ritual acontece
       if (S.end || S.sus) return; const a = alive(S);
@@ -374,7 +377,7 @@ const R = (() => {
         case 'enterrado': if (P(t).dead || await blocked(t, i)) break; P(t).en = 1; P(t).hate[i] += 1; await fx(`${N(S, t)} foi enterrado vivo: no próximo turno, não pode usar cartas.`); break;
         case 'velorio': { const l = []; for (const j of order(S, i + 1)) if (j !== i && P(j).hand.length && !await blocked(j, i)) l.push(j); const g = {}; await Promise.all(l.map(async j => { g[j] = await pick(j, 'velorio', `Velório de ${ob(S, i)}. Descartar qual carta?`, p0(j), {}); })); l.forEach(j => { const c = take(j, c => c.u === g[j]); if (c) bury(c); P(j).hate[i] += .7; }); await fx(l.length ? `${l.map(j => N(S, j)).join(', ').replace(/, ([^,]*)$/, ' e $1')} ${l.length > 1 ? 'descartam' : 'descarta'} 1 carta.` : 'Ninguém descarta nada.', { slow: 1 }); break; }
         case 'dragao': S.F.hit = 1; for (const j of order(S, i + 1)) if (j !== i && !over()) await damage(j, 1, i); if (!over()) await hitCujo(i, 1); if (!over() && !p.dead) { p.hp += 2; await fx(`${p.n} ganha 2 vidas.`, { heal: i, d: 2 }); await ciumes(i); } break;
-        case 'mago': { const c = []; for (let k = 0; k < 3; k++) { if (!S.deck.length) S.deck = shuf(S.grave.splice(0)); if (S.deck.length) c.push(S.deck.pop()); } if (!c.length) break; const u = await pick(d, 'mago', `Usar qual agora?${c.some(x => !usable(S, i, x.id)) ? ' A que não der para usar vai para a mão.' : ''}`, c.map(x => ({ v: x.u, l: C[x.id].n, card: x.id })), { i });
+        case 'mago': { const c = []; for (let k = 0; k < 3; k++) { repor(); if (S.deck.length) c.push(S.deck.pop()); } if (!c.length) break; const u = await pick(d, 'mago', `Usar qual agora?${c.some(x => !usable(S, i, x.id)) ? ' A que não der para usar vai para a mão.' : ''}`, c.map(x => ({ v: x.u, l: C[x.id].n, card: x.id })), { i });
           const y = c.find(x => x.u === u); S.deck.unshift(...c.filter(x => x.u !== u));
           const e2 = usable(S, i, y.id) ? await prep(y.id, i, d) : { id: null };
           if (!e2.id) { p.hand.push(y); await fx(`${p.n} guarda a carta que o Mago mostrou.`, { a: i }); break; }
@@ -431,7 +434,7 @@ const R = (() => {
     const enterrou = i => P(i).ent && S.tn === S.round * 10 + i; // Enterrado Vivo vale só no próprio turno
     function legal(i) {
       const p = P(i), a = alvos(S, i).map(t => ({ k: 'atk', t }));
-      a.push({ k: 'coin' }, { k: 'draw' }); p.hand.forEach(c => !enterrou(i) && usaC(S, i, c.id, 1, CF && c.k) && a.push({ k: 'use', u: c.u, id: c.id })); if (CF) pares(p.hand).forEach(([x, y]) => a.push({ k: 'comb', u: x.u, u2: y.u, id: x.id, id2: y.id })); S.shop.forEach((c, x) => p.coins >= C[c.id].c && p.br !== S.round && !besta(S, i) && a.push({ k: 'buy', x, id: c.id })); return a;
+      a.push({ k: 'coin' }); if (p.dr !== S.round && p.hand.length < MAO) a.push({ k: 'draw' }); p.hand.forEach(c => !enterrou(i) && usaC(S, i, c.id, 1, CF && c.k) && a.push({ k: 'use', u: c.u, id: c.id })); if (CF) pares(p.hand).forEach(([x, y]) => a.push({ k: 'comb', u: x.u, u2: y.u, id: x.id, id2: y.id })); S.shop.forEach((c, x) => p.coins >= C[c.id].c && p.hand.length < MAO && p.br !== S.round && !besta(S, i) && a.push({ k: 'buy', x, id: c.id })); return a;
     }
 
     async function ataca(extra) { // o Cujo ataca: no fim da rodada ou com o Sino Fúnebre
@@ -542,7 +545,7 @@ const R = (() => {
         case 'necromante': { const h = P(t).hand, k = h.findIndex(c => c.u === ev.u); if (k < 0 || await blocked(t, i)) break; const c = h.splice(k, 1)[0]; S.out = (S.out || 0) + (c.k ? 2 : 1); P(t).hate[i] += 1.5; await fx(`${C[c.id].n} de ${ob(S, t)} sai do jogo${c.k ? ', com a combinada' : ''}.`, { card: c.id, b: t }); break; }
         case 'sacerdote': await apply(ev, i, d); if (cb && !p.dead) { p.coins++; sc(i, 3, 1); await fx(`${p.n} ganha 1 moeda.`, { a: i }); if (ev.e2 && ev.e2.id) { await fx(`${p.n} também repete ${descC(ev.e2)}.`, { card: ev.e2.id, a: i, b: ev.e2.t }); await applyC(ev.e2, i, d); } } break;
         case 'mago': {
-          const c = []; for (let k = 0; k < 3; k++) { if (!S.deck.length) S.deck = shuf(S.grave.splice(0)); if (S.deck.length) c.push(S.deck.pop()); }
+          const c = []; for (let k = 0; k < 3; k++) { repor(); if (S.deck.length) c.push(S.deck.pop()); }
           for (let v = 0; v < (cb ? 2 : 1) && c.length && !over() && !p.dead; v++) {
             const u = await pick(d, 'mago', v ? 'Usar qual como segunda?' : `Usar qual agora?${c.some(x => !usable(S, i, x.id)) ? ' A que não der para usar vai para a mão.' : ''}`, c.map(x => ({ v: x.u, l: C[x.id].n, card: x.id })), { i }), y = c.splice(c.findIndex(x => x.u === u), 1)[0], e = usable(S, i, y.id) ? await prepC(y.id, i, d) : { id: null };
             if (!e.id) { p.hand.push(y); await fx(`${p.n} guarda a carta que o Mago mostrou.`, { a: i }); continue; }
@@ -626,13 +629,17 @@ const R = (() => {
     }
     const combina = (a, b) => a.id === b.id || a.id === 'dragao' && CB[b.id].l === 'f' || b.id === 'dragao' && CB[a.id].l === 'f', paresBaralho = i => P(i).hand.filter(c => !C[c.id].c && !c.k && S.deck.some(b => combina(c, b)));
 
+    // passou do limite por efeito de carta: escolhe o que descartar
+    async function excesso() { for (const j of order(S, S.start)) while (!over() && !P(j).dead && P(j).hand.length > MAO) { const u = await pick(j, 'descarta', `Sua mão passou de ${MAO} cartas. Descarte 1.`, p0(j), { i: j }), c = take(j, c => c.u === u) || take(j, () => true); bury(c); await fx(`${N(S, j)} passou de ${MAO} cartas e descarta ${C[c.id].n}.`, { card: c.id, a: j }); } }
     // ---- fases
+    await excesso(); if (S.end) return;
     if (S.ph === 'obj') {
       S.F = {}; if (S.cujo <= 0) { S.cujo = S.cujoMax; await fx('O Cujo voltou com a vida cheia.'); }
       S.p.forEach(p => { p.gp = 0; p.tq = 0; }); S.fz = []; if (CF) { S.F.a0 = alive(S).length; S.cbe = S.cujo <= 2 ? 1 : 0; } S.obj = S.seals.length < META(S) && S.odeck.pop() || null; S.ph = S.ex && S.ex.includes(1) ? 'gho' : 'turn'; S.i = 0; while (S.p[S.start].dead) S.start = (S.start + 1) % S.n;
       let nw = ''; if (S.round > 1 && S.sdeck.length) { const c = S.sdeck.pop(); S.shop.push(c); nw = ` Nova carta na loja: ${C[c.id].n}.`; } // a cada rodada entra uma especial
       // com 3 selos não abre objetivo: só falta o sangue
       if (S.obj) await fx(`Rodada ${S.round}. Objetivo: ${O[S.obj].n}.${nw}`, { obj: S.obj, slow: 1 }); else await fx(S.fallen || S.p.some(p => p.dead) ? `Rodada ${S.round}, a última! No fim dela, o Ritual decide quem vence.${nw}` : `Rodada ${S.round}. Os ${META(S)} selos estão prontos, falta uma morte.${nw}`, { slow: 1, big: 1 }); if (S.obj === 'presa') { const l = alive(S), t = any(l); S.F.presa = t; await fx(`O sorteio aponta ${ob(S, t)}: é a presa desta rodada.`, { big: 1, b: t }); }
+      for (const j of alive(S)) { P(j).coins++; sc(j, 3, 1); } await fx('Cada vivo ganha 1 moeda.', { todos: 1 });
       if (S.round % 3 === 0) { S.F.nt = 1; await fx(CF ? 'A Noite da Caça chegou.' : 'A Noite da Sorte chegou.', { noite: 1 }); await luck(); S.F.nt = 0; } S.F.gan = 0; return;
     }
     if (S.ph === 'gho') { // fantasmas: na ordem em que morreram, um por vez
@@ -653,7 +660,7 @@ const R = (() => {
       if (p.dead) return;
       if (p.skip && fz == null) { p.skip = 0; await fx(`${p.n} foi arrastado e perde o turno.`, { turn: i }); return; }
       let d = i; if (p.hij != null && fz == null) { if (!P(p.hij).dead) d = p.hij; p.hij = null; }
-      const a = await ask(d, { t: 'action', as: i, legal: legal(i).filter(x => d === i || x.k !== 'buy' && x.k !== 'comb' && (x.k !== 'use' || !C[x.id].c)) });
+      const a = await ask(d, { t: 'action', as: i, legal: legal(i).filter(x => d === i || x.k !== 'buy' && x.k !== 'draw' && x.k !== 'comb' && (x.k !== 'use' || !C[x.id].c)) });
       if (d !== i) await fx(`${N(S, d)} decide por ${ob(S, i)}.`, { turn: i });
       if (a.k === 'comb') { await junta(i, a.u, a.u2); denovo(); if (fz != null) S.fzu = S.log.length; return; }
       if (a.k === 'atk' && CF) { // ataque comum: você escolhe receber como Caçador ou como Fera
@@ -661,7 +668,7 @@ const R = (() => {
         if (k && !p.dead && !over()) { const v = besta(S, i) ? 'moeda' : await pick(i, 'paga', `Você causou ${k} de dano. Receber como Caçador ou como Fera?`, [{ v: 'moeda', l: `${k} ${k > 1 ? 'moedas' : 'moeda'}` }, { v: 'vida', l: '1 vida' }], { k }); await lado(i, v === 'vida' ? 'f' : 'c', k); }
       } else if (a.k === 'atk') { const n = 1 + pay(p); await fx(`${p.n} ataca ${ob(S, a.t)}.`, { a: i, b: a.t, atk: 1 }); if (a.t === 'cujo') await hitCujo(i, n); else { S.F.hit = 1; await damage(a.t, n, i); } }
       if (a.k === 'coin') { const k = CF && p.hand.some(c => c.id === 'mercenario' && c.k) ? 4 : 2; p.coins += k; sc(i, 3, k); await fx(`${p.n} junta ${k} moedas.`, { a: i }); }
-      if (a.k === 'draw') { drawChar(i); await fx(`${p.n} pega 1 personagem.`, { a: i }); }
+      if (a.k === 'draw') { p.dr = S.round; drawChar(i); denovo(); await fx(`${p.n} pega 1 personagem.`, { a: i }); if (fz != null) S.fzu = S.log.length; check(); return; } // livre, 1 vez por rodada
       if (a.k === 'buy') { const c = S.shop[a.x]; p.coins -= C[c.id].c; sc(i, 2, C[c.id].c); p.hand.push(c); S.shop.splice(a.x, 1); S.F.used = 1; p.br = S.round; denovo(); await fx(`${p.n} compra ${C[c.id].n}.`, { card: c.id, a: i }); }
       if (a.k === 'use') { const sp = C[p.hand.find(c => c.u === a.u).id].c; await use(i, a.u, d); if (sp && !p.dead && !over()) { denovo(); if (fz != null) S.fzu = S.log.length; check(); return; } } // especial não gasta a ação
       if (a.k === 'buy' && fz != null) S.fzu = S.log.length; if (a.k !== 'buy' && p.ex && !p.dead && !over()) { p.ex--; denovo(); } // Ampulheta: mais uma ação
@@ -780,6 +787,7 @@ const R = (() => {
     const p = S.p[i];
     if (q.t === 'action') {
       const a = q.as; if (a !== i) return; const me = p, fast = S.obj === 'jejum' && !S.F.used ? 2.6 * coo(S, i) : 0, val = x => { const c = me.hand.find(c => c.u === x.u); return worthC(S, i, c); };
+      const dw = q.legal.find(x => x.k === 'draw'); if (dw) return dw;
       const cb = q.legal.filter(x => x.k === 'comb'); if (cb.length && p.it !== 'purosangue' && (p.it === 'alfa' || rnd() < (S.obj === 'evolucao' ? .95 : .75))) return any(cb);
       const sp = q.legal.filter(x => x.k === 'use' && C[x.id].c).map(x => [x, val(x) - fast + nz(1.2)]).sort((x, y) => y[1] - x[1])[0]; if (sp && sp[1] > 3.2 + (p.it === 'segredos' && me.hand.filter(c => C[c.id].c).length <= 1 ? 2.4 : 0)) return sp[0];
       const by = q.legal.filter(x => x.k === 'buy').map(x => [x, (x.id === 'volta' ? 4.4 : worthC(S, i, { id: x.id })) - C[x.id].c * .25 - fast + nz(1) - (p.it === 'cobica' && me.coins - C[x.id].c < 6 ? 2 : 0) + (p.it === 'segredos' ? 1.5 : 0)]).sort((x, y) => y[1] - x[1])[0]; if (by && by[1] > 2.2) return by[0];
@@ -787,7 +795,7 @@ const R = (() => {
       for (const x of q.legal) {
         if (['buy', 'comb'].includes(x.k) || x.k === 'use' && C[x.id].c) continue; let v = 0;
         if (x.k === 'atk') { const d = 1 + me.blade + B; v = x.t === 'cujo' ? (S.cujo <= d ? 8 + (p.it === 'deuses' ? 5 : 0) : 2.7 + (['ruina', 'deuses'].includes(p.it) && !done(S, i) ? 1.6 : 0) + (S.obj === 'cacada' || S.obj === 'grandecacada' ? 2.6 * coo(S, i) : 0)) : 1.9 + d * .5 + want(S, i, x.t) * .5 + (S.p[x.t].hp <= d ? 4 : 0) - (S.p[x.t].bq ? 1.5 : 0) + (S.obj === 'vontade' && S.p[x.t].hp <= d ? 2 : 0) + (S.F.presa === x.t && S.obj === 'presa' ? 2 * coo(S, i) : 0) - (S.obj === 'tregua' && !S.F.hit ? 3 * coo(S, i) : 0) + (S.p[x.t].cp ? .8 : 0); }
-        if (x.k === 'coin') v = (mc ? 5.4 : 3.6) - me.coins * .5 + (p.it === 'cobica' && me.coins < 6 ? 1.4 + me.coins * .4 : 0); if (x.k === 'draw') v = me.hand.length < 3 ? 3 - me.hand.length * .5 : .8 - (me.hand.length - 3) * .4 + (['obsessao', 'purosangue'].includes(p.it) && me.hand.length < 5 ? 3 : 0) + (p.it === 'alfa' ? 1.4 : 0);
+        if (x.k === 'coin') v = (mc ? 5.4 : 3.6) - me.coins * .5 + (p.it === 'cobica' && me.coins < 6 ? 1.4 + me.coins * .4 : 0); if (x.k === 'draw') v = me.hand.length < 3 ? 3 - me.hand.length * .5 : .8 - (me.hand.length - 3) * .4 + (['obsessao', 'purosangue'].includes(p.it) && me.hand.length < 6 ? 3 : 0) + (p.it === 'alfa' ? 1.4 : 0);
         if (x.k === 'use') { v = val(x) - fast; const c = me.hand.find(c => c.u === x.u); if (p.it === 'alfa' && c.k && S.seals.length) v -= 2.5; if (S.obj === 'banquete' && !(S.F.ab || []).includes(i)) v += 2.8 * coo(S, i); }
         if (S.obj === 'sempiedade' && !(S.F.cz || []).includes(i) && (x.k === 'atk' || x.k === 'use' && ['carniceiro', 'mercenario', 'vampiro', 'papao', 'quimera', 'dragao'].includes(x.id))) v += 2.4 * coo(S, i);
         if (p.it === 'sacrilegio' && (x.id === 'sacerdote')) v -= 5; if (p.it === 'sacrilegio' && x.k === 'draw' && !done(S, i)) v += 1.4; if (p.it === 'interesseiro' && x.k === 'coin') v += 1.1; if (p.it === 'desapego' && x.k === 'coin' && S.seals.length) v -= 4;
@@ -805,7 +813,7 @@ const R = (() => {
       case 'caca': return others(S, i).some(j => S.p[j].hp <= 2 + Bq && !S.p[j].bq) ? 'dano' : p.hp <= 3 ? 'vida' : V.includes('par') && (p.it === 'alfa' || rnd() < .4) ? 'par' : rnd() < .4 ? 'dano' : p.it === 'cobica' ? 'moedas' : any(['vida', 'moedas']);
       case 'premio': return any(V);
       case 'desenterra': { const h = p.hand.filter(c => !c.k && !C[c.id].c); return q.opts.map(o => [o.v, worthC(S, q.i, { id: o.card === 'humano' ? 'bruxa' : o.card }) + (h.some(c => c.id === o.card) ? 3 : 0) + nz(.8)]).sort((a, b) => b[1] - a[1])[0][0]; }
-      case 'entrega': case 'velorio': return p.hand.filter(c => V.includes(c.u)).map(c => [c.u, (c.id === 'humano' ? 3.6 : c.id === 'volta' ? 4 : worthC(S, i, c)) + (c.k ? 3 : 0) + (p.it === 'sacrilegio' && c.id === 'sacerdote' ? 9 : 0) + nz(1)]).sort((a, b) => a[1] - b[1])[0]?.[0] ?? any(V);
+      case 'descarta': case 'entrega': case 'velorio': return p.hand.filter(c => V.includes(c.u)).map(c => [c.u, (c.id === 'humano' ? 3.6 : c.id === 'volta' ? 4 : worthC(S, i, c)) + (c.k ? 3 : 0) + (p.it === 'sacrilegio' && c.id === 'sacerdote' ? 9 : 0) + nz(1)]).sort((a, b) => a[1] - b[1])[0]?.[0] ?? any(V);
       case 'encontro': if (!q.ve) return; { const e = S.p[q.ele], me = S.p[q.eu]; return q.ve === 'rosa' ? (me.hp <= 3 && e.hp > 1 || rnd() < .25 ? 'rosa' : 'espinho') : e.hp <= 2 && me.hp > 2 ? 'espinho' : 'rosa'; }
       case 'ganancia': return pl.length && rnd() < .65 ? pl.map(j => [j, Math.max(...S.p[j].hand.map(c => c.k ? 6 : 3)) + nz(2)]).sort((a, b) => b[1] - a[1])[0][0] : null;
       case 'penitencia': return V.map(v => [v, v == null ? 0 : v === 'bencao' ? (p.hp <= 3 ? 4.6 : 2.6) : worthC(S, q.i, { id: v })]).sort((a, b) => b[1] - a[1])[0][0];
@@ -821,6 +829,7 @@ const R = (() => {
     if (q.t === 'action') {
       const a = q.as, me = S.p[a], hij = a !== i, fast = S.obj === 'jejum' && !S.F.used ? 2.6 * coo(S, i) : 0;
       if (hij) { const g = q.legal.filter(x => x.k === 'atk' && x.t !== i && x.t !== 'cujo'); return g.length ? { k: 'atk', t: victim(S, i, g.map(x => x.t)) } : { k: 'atk', t: 'cujo' }; }
+      const dw = q.legal.find(x => x.k === 'draw'); if (dw) return dw;
       // especiais são de graça: usa antes da ação quando vale a pena
       const sp = q.legal.filter(x => x.k === 'use' && C[x.id].c).map(x => [x, worth(S, i, x.id) - fast + nz(1.2) + (x.id === 'lamina' && q.legal.some(y => ['vampiro', 'papao'].includes(y.id)) ? 1 : 0)]).sort((x, y) => y[1] - x[1])[0];
       if (sp && sp[1] > 3.1 + (p.it === 'segredos' && me.hand.filter(c => C[c.id].c).length <= 1 ? 2.4 : 0)) return sp[0];
@@ -842,7 +851,7 @@ const R = (() => {
       case 'alvo': { const x = q.id; if (x === 'sacerdote') return pl.includes(i) ? i : pl[0]; if (x === 'mumia') return pl.includes(i) && !suic(S, i) ? i : any(pl); if (x === 'coveiro') return V.includes('cujo') && (rnd() < .6 || !pl.length) ? 'cujo' : pl.sort((a, b) => S.p[b].hand.length - S.p[a].hand.length + nz(1))[0]; if (x === 'assombro') return pl.sort((a, b) => Math.min(2, S.p[b].coins) - Math.min(2, S.p[a].coins) + (p.hate[b] - p.hate[a]) * .1)[0]; if (x === 'barganha') return victim(S, i, pl, q.r === 6 ? 2 : [3, 5].includes(q.r) ? 1 : 0); if (x === 'tabua') return any(pl.filter(j => !S.p[j].dead).length ? pl.filter(j => !S.p[j].dead) : pl); if (x === 'zumbi') { const l = pl.filter(j => !S.p[j].vi); return victim(S, i, l.length ? l : pl); } if (x === 'poltergeist' || x === 'enterrado') return victim(S, i, pl, 0); if (x === 'volta') return any(V); if (x === 'troca') return q.i === i ? pl.sort((a, b) => S.p[b].hp - S.p[a].hp)[0] : any(V); if (x === 'papao' && V.includes('cujo') && q.i === i && (S.cujo <= 2 || S.obj === 'cacada' && rnd() < coo(S, i))) return 'cujo'; if (x === 'vampiro' && V.includes('cujo') && q.i === i && (S.cujo <= 1 || S.obj === 'cacada' && rnd() < coo(S, i) || S.obj === 'tregua' && !S.F.hit && rnd() < coo(S, i))) return 'cujo'; if (x === 'eclipse') return i; if (x === 'noiva') return pl.filter(j => j !== i).sort((a, b) => S.p[b].hate[i] + p.hate[a] - S.p[a].hate[i] - p.hate[b])[0]; if (x === 'amante') return pl.filter(j => j !== i).sort((a, b) => p.hate[a] - p.hate[b] + nz(2))[0]; if (x === 'anel') return pl.sort((a, b) => S.p[b].hp + S.p[b].hate[i] - S.p[a].hp - S.p[a].hate[i])[0]; if (x === 'cartaamor') return pl.sort((a, b) => +(S.p[a].pub || (p.sei || []).includes(a)) - +(S.p[b].pub || (p.sei || []).includes(b)) || S.p[b].coins - S.p[a].coins)[0]; if (x === 'cupido') { const l = pl.filter(j => j !== i); return victim(S, i, l); } if (x === 'duelo') { const l = pl.filter(j => j !== i); return victim(S, i, l); } const l = pl.filter(j => j !== i); return l.length ? victim(S, i, l, x === 'papao' ? 2 : 1) : any(V); }
       case 'fantasma': { const l = pl.filter(j => S.p[j].hand.length); return any(l.length ? l : pl); }
       case 'reviver': return I[p.it].g && S.seals.length > 0 && done(S, i) ? 0 : 1;
-      case 'entrega': case 'velorio': return q.opts.map(o => [o.v, (o.card === 'humano' ? 3.6 : o.card === 'volta' ? 4 : worth(S, i, o.card)) + (p.it === 'sacrilegio' && o.card === 'sacerdote' ? 9 : 0) + nz(1)]).sort((a, b) => a[1] - b[1])[0][0];
+      case 'descarta': case 'entrega': case 'velorio': return q.opts.map(o => [o.v, (o.card === 'humano' ? 3.6 : o.card === 'volta' ? 4 : worth(S, i, o.card)) + (p.it === 'sacrilegio' && o.card === 'sacerdote' ? 9 : 0) + nz(1)]).sort((a, b) => a[1] - b[1])[0][0];
       case 'almas': return rnd() < .3 + coo(S, i) * .6 ? q.opts.map(o => [o.v, Object.keys(C).indexOf(o.card)]).sort((a, b) => a[1] - b[1])[0][0] : any(V);
       case 'condena': { const f = [...pl].sort((a, b) => S.p[b].hp - S.p[a].hp || a - b)[0]; return rnd() < .25 + coo(S, i) * .65 ? f : victim(S, i, pl); }
       case 'alvo2': if (q.id === 'tabua') return any(pl); if (q.id === 'cupido') { const l = pl.filter(j => j !== i); return l.length ? victim(S, i, l) : pl[0]; } if (q.id === 'eclipse') return pl.sort((a, b) => S.p[b].hand.length - S.p[a].hand.length)[0]; { const l = pl.filter(j => j !== i); return l.length ? victim(S, i, l) : pl[0]; }
@@ -870,5 +879,5 @@ const R = (() => {
       case 'escolha': return suic(S, i) ? null : victim(S, i, pl);
     } return any(V);
   }
-  return { CB, JF, META, cf, besta, pares, C, O, J, I, done, tem, veda, create, run, bot, usable, alive, effGrave, ob, NAMES };
+  return { CB, JF, META, MAO, cf, besta, pares, C, O, J, I, done, tem, veda, create, run, bot, usable, alive, effGrave, ob, NAMES };
 })();

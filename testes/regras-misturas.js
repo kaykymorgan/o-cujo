@@ -36,4 +36,13 @@ const usa=id=>q=>q.legal.find(a=>a.k==='use'&&a.id===id),atk=t=>q=>q.legal.find(
  for(const [b,m,e] of [['rosa','rosa',[10,10,0,0]],['rosa','espinho',[9,7,3,0]],['espinho','rosa',[7,8,0,3]],['espinho','espinho',[7,6,0,0]]]){S=mk(S=>S.da(0,cd('amante',1)));const od=[];L=await roda(S,usa('amante'),{amante:1,encontro:(q,i)=>{od.push([i,q.ve]);return i===0?m:b}});const v=[S.p[0].hp,S.p[1].hp,S.p[0].coins,S.p[1].coins];T('Amante '+m+' x '+b+' '+v,od[0][0]===1&&od[1][1]===b&&v.join()===e.join())}
  S=mk(S=>{S.p[1].ci=1});await roda(S,atk(2),{paga:'vida'});T('Ciúmes vale na vida de Fera',S.p[0].hp===9&&S.p[1].hp===9);
  S=mk(S=>{S.an=[{a:0,b:1,n:3}]});a=null;await roda(S,q=>{a=q.legal;return moeda(q)});T('Anel vale no modo',!a.some(x=>x.k==='atk'&&x.t===1));
+ // ações novas
+ for(const ex of [[],[2],[1,3]]){EX=ex;const sem=S=>{S.F={};S.obj=null};
+  S=mk(S=>{sem(S);S.da(0,'bruxa')});let v=[];await roda(S,q=>{v.push(q.legal.some(a=>a.k==='draw'));return q.legal.find(a=>a.k==='draw')||moeda(q)},{},2);T('carta livre, 1 vez, ex '+ex,v.join()==='true,false'&&S.p[0].hand.length===2&&S.i===1);
+  S=mk(S=>{sem(S);S.deck=[];S.grave=[];S.ba=['duende','bruxa']});await roda(S,q=>q.legal.find(a=>a.k==='draw')||moeda(q));T('baralho novo',S.p[0].hand.length===1&&S.deck.length===1);
+  S=mk(S=>{S.ph='obj';S.round=2;S.p[2].dead=true;S.p.forEach(p=>p.coins=1)});await roda(S,moeda);T('1 moeda por rodada para os vivos',S.p[0].coins===2&&S.p[1].coins===2&&S.p[2].coins===1)}
+ S=mk(S=>{S.da(0,'sacerdote');S.p.forEach(p=>p.coins=2);S.F.cards=[{by:1,id:'ampulheta'},{by:1,id:'duende'}]});L=await roda(S,usa('sacerdote'),{penitencia:'duende'});T('Sacerdote sem Ampulheta',!L.find(x=>x.key==='penitencia').opts.some(o=>o.v==='ampulheta'));
+ S=mk(S=>{S.da(0,...Array(8).fill('bruxa'));S.p[0].coins=9;S.shop=[cd('lamina')]});a=null;await roda(S,q=>{a=q.legal;return moeda(q)});T('mão cheia não pega nem compra',!a.some(x=>['draw','buy'].includes(x.k)));
+ S=mk(S=>{S.da(0,...Array(7).fill('bruxa'));S.p[0].coins=9;S.shop=[cd('lamina')]});a=null;await roda(S,q=>{a=q.legal;return moeda(q)});T('com 7 ainda pega e compra',a.some(x=>x.k==='draw')&&a.some(x=>x.k==='buy'));
+ S=mk(S=>{S.da(1,...Array(9).fill('bruxa'),'duende')});L=await roda(S,moeda);T('passou de 8: descarta até 8',S.p[1].hand.length===8&&L.filter(x=>x.key==='descarta').length===2);
  console.log(ok,'certos,',ruim,'errados')})();
