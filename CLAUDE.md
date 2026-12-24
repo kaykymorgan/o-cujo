@@ -9,19 +9,18 @@ Jogo de cartas de traição para 3 a 6 pessoas, com arte de gravura medieval. Ve
 - Manual impresso e livretos só quando as regras fecharem.
 
 ## Pastas
-- `site/`: o que vai para o ar (Cloudflare Workers).
-- `site/teste/`: o novo modo base, em teste. Tem `index.html`, `img/` e `mus/` próprios.
-- `src/teste/`: código do teste. `engine.js` são as regras e os bots, `net.js` é o online, `page.html` é a tela.
-- `fontes/`: scripts em Python que geram as artes, as cenas e as músicas. Os caminhos `/home/claude/...` dentro deles são da máquina antiga e precisam ser trocados.
+- `site/`: o que vai para o ar (Cloudflare Workers). `index.html` é gerado, `img/` e `mus/` são as imagens e as músicas.
+- `src/`: código do jogo. `engine.js` são as regras e os bots, `net.js` é o online, `page.html` é a tela.
+- `servidor.js` e `wrangler.jsonc`: a sala online e a publicação.
+- `testes/`: `simular.js` joga partidas só com bots e confere as cartas. Uso: `node testes/simular.js 300`.
+- `fontes/`: scripts em Python que geram as artes, as cenas e as músicas. Os caminhos `/home/claude/...` dentro deles são da máquina antiga e precisam ser trocados. `fontes/testes/` já está com os caminhos certos.
 
-## Montar o teste
-1. Dentro de `src/teste`: `python build.py` junta `engine.js` e `net.js` no `page.html` e cria `index.html`.
-2. Nesse `index.html`, trocar todo `'ocujo-` por `'ocujot-`, para não misturar com o que o jogo atual guarda no navegador.
-3. Copiar para `site/teste/index.html`.
+## Montar o jogo
+Na raiz, `python montar.py` junta `engine.js` e `net.js` no `page.html` e cria `site/index.html`. Ele também troca `'ocujo-` por `'ocujot-` nas chaves salvas no navegador, para não misturar com o que o jogo antigo guardou.
 
-Editar sempre em `src/teste`, nunca direto no `index.html`. O jogo atual em `site/` ainda usa as regras antigas: não mexer sem pedido.
+Editar sempre em `src/`, nunca direto no `site/index.html`. Para testar: `npx wrangler dev` e abrir `http://localhost:8787/`.
 
-## Regras do novo modo base
+## Regras
 - 7 vidas. 63 personagens (17 tipos), 42 especiais (21 tipos, 2 de cada), 14 objetivos, 16 intenções.
 - Quantidade por personagem: Vampiro 3, Bicho-papão 3, Zumbi 3, Carniceiro 3, Dragão 2, Humano 5, Múmia 5, Quimera 4, Sacerdote 5, Duende 4, Poltergeist 4, Bruxa 5, Basilisco 4, Cupido 3, Metamorfo 3, Mago 3, Coveiro 4.
 - Rodada: abre objetivo e todos ganham 1 moeda; fantasmas; turnos; o Cujo ataca; objetivo cumprido dá 1 selo.
@@ -41,7 +40,5 @@ Editar sempre em `src/teste`, nunca direto no `index.html`. O jogo atual em `sit
 
 ## Falta fazer
 1. Testar com gente de verdade: duração, Pacto contra Ritual, cartas esquecidas (bots quase não usam Bruxa e Cupido).
-2. Decidir se as artes corrigidas (pescoços, barbas, mãos) entram também no jogo atual.
-3. Modo Caçada, o segundo modo.
-4. Expansões e impressos, depois das regras fechadas.
-5. Tirar de `site/teste/img` as imagens que o teste não usa.
+2. Modo Caçada, o segundo modo.
+3. Expansões e impressos, depois das regras fechadas.

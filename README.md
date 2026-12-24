@@ -8,64 +8,51 @@ O mundo está acabando, e vocês se juntam para despertar uma divindade antiga, 
 
 **[Jogar agora](https://o-cujo.kayky-morgan.workers.dev/)** no navegador, contra bots ou online com os amigos.
 
-![A mesa do jogo](docs/mesa.jpg)
-
 ## Como se vence
 
-- **Pacto de Sangue:** seja o único vivo.
-- **Ritual:** o grupo junta 3 selos e alguém já morreu. Uma rodada depois do 3º selo, vence quem estiver vivo e com a **intenção secreta** cumprida.
+Cada um começa com **7 vidas** e uma **intenção secreta**.
 
-Se ninguém conseguir, o Cujo vence. Dá para mudar de ideia no meio do jogo.
+- **Pacto:** seja o único vivo.
+- **Ritual:** o grupo junta 3 selos e alguém já morreu. Uma rodada depois do 3º selo, vence quem estiver vivo e com a intenção cumprida.
+
+Se ninguém cumprir, o Cujo vence.
 
 ## Uma rodada
 
-1. **Objetivo:** abre um novo. Se o grupo cumprir, ganha um selo.
-2. **Turnos:** cada um faz 1 ação: atacar, pegar 2 moedas, pegar 1 carta ou usar um personagem.
-3. **O Cujo ataca:** um dado escolhe quem, outro escolhe o que acontece.
-4. **Selo:** hora de ver se o grupo cumpriu o objetivo.
+1. **Objetivo:** abre um novo, e todos ganham 1 moeda.
+2. **Fantasmas:** quem morreu age.
+3. **Turnos:** cada um joga o seu.
+4. **O Cujo ataca.**
+5. **Selo:** se o grupo cumpriu o objetivo, ganha 1.
 
-![Personagens do jogo base](docs/personagens.jpg)
+## No seu turno
 
-A cada 3 rodadas vem a **Noite da Sorte**: todos rolam um dado, até o Cujo, e o maior ganha um prêmio.
+Faça **1 ação**: atacar, pegar 2 moedas ou usar um personagem.
 
-## Expansões
+De graça, você ainda pode pegar 1 carta, comprar 1 especial, usar especiais e combinar 2 cartas iguais. A mão vai até 8 cartas.
 
-São três, todas opcionais, e dá para juntar até duas por partida.
+## Fantasmas
 
-### A morte não é nada
+Quem morre continua na mesa. O fantasma rola o dado em um vivo: **ímpar** protege, **par** rouba 1 carta. Com 2 cartas ou 4 moedas, ele volta com 1 vida e 1 carta.
 
-![A morte não é nada](docs/expansao-1.jpg)
+## O Cujo
 
-Quem morre continua na mesa como **fantasma**. A cada rodada, ele visita um vivo e rola o dado: par protege, ímpar rouba uma carta. Com 3 cartas roubadas, pode voltar à vida.
+Ele tem 2 vidas a mais que o número de jogadores, e cada ataque nele dá 1 moeda. Quando ele morre, quem causou dano é recompensado:
 
-### Espinhos e Rosas
+| Dano causado | Recompensa |
+|---|---|
+| 2 | 2 vidas |
+| 3 | 3 vidas |
+| Mais de 3 | 3 vidas e 1 moeda por dano extra |
 
-![Espinhos e Rosas](docs/expansao-2.jpg)
+Quem dá o último golpe controla o próximo ataque dele.
 
-Encontros, noivados e ciúme. No **Encontro**, os dois escolhem em segredo entre rosa e espinho: dá para confiar ou trair.
+## Os mapas
 
-### Caçadores e Feras
+São 8, e cada partida sorteia um.
 
-![Caçadores e Feras](docs/expansao-3.jpg)
-
-Outro jeito de jogar, bem mais sangrento, com 6 vidas e só 2 selos para o Ritual:
-
-- **Mãos abertas:** todos veem as cartas de todos. Só a intenção é secreta.
-- **Dois lados:** Caçadores ganham moedas ao causar dano, e Feras ganham vida.
-- **Combinar:** duas cartas iguais viram uma mais forte.
-- **Besta:** com 2 vidas ou menos, você bate mais forte.
-- **Frenesi:** matou alguém, joga de novo.
-
-A Noite da Sorte vira **Noite da Caça**: o maior dado ganha um prêmio, e o menor perde 1 vida.
-
-![Noite da Sorte e Noite da Caça](docs/noites.jpg)
-
-### Uma arena para cada mistura
-
-![As seis arenas das expansões](docs/arenas.jpg)
+![Os oito mapas](novo-mesa.jpg)
 
 ## Online
 
-Uma pessoa cria a sala e manda o código. Quem criou escolhe as expansões e quantas vitórias valem a série, de 1 a 10, e pode trocar as expansões entre uma partida e outra. Lugar vazio vira bot.
-
-
+Uma pessoa cria a sala e manda o código. Quem criou escolhe quantos jogam e quantas vitórias valem a série, de 1 a 10. Lugar vazio vira bot.
