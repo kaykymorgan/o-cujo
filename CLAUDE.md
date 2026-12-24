@@ -12,6 +12,7 @@ Jogo de cartas de traição para 3 a 6 pessoas, com arte de gravura medieval. Ve
 - `site/`: o que vai para o ar (Cloudflare Workers). `index.html` é gerado, `img/` e `mus/` são as imagens e as músicas.
 - `src/`: código do jogo. `engine.js` são as regras e os bots, `net.js` é o online, `page.html` é a tela.
 - `servidor.js` e `wrangler.jsonc`: a sala online e a publicação.
+- `docs/`: as imagens do `README.md`.
 - `testes/`: `simular.js` joga partidas só com bots e confere as cartas. Uso: `node testes/simular.js 300`.
 - `fontes/`: scripts em Python que geram as artes, as cenas e as músicas. Os caminhos `/home/claude/...` dentro deles são da máquina antiga e precisam ser trocados. `fontes/testes/` já está com os caminhos certos.
 

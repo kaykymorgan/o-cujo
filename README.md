@@ -31,6 +31,24 @@ Faça **1 ação**: atacar, pegar 2 moedas ou usar um personagem.
 
 De graça, você ainda pode pegar 1 carta, comprar 1 especial, usar especiais e combinar 2 cartas iguais. A mão vai até 8 cartas.
 
+## As cartas
+
+**Personagens:** são 17 tipos. Usar um gasta a sua ação.
+
+![Alguns personagens](docs/personagens.jpg)
+
+**Especiais:** são 21, comprados na loja com moedas.
+
+![Alguns especiais](docs/especiais.jpg)
+
+**Objetivos:** são 14. O grupo tenta cumprir o da rodada para ganhar um selo.
+
+![Alguns objetivos](docs/objetivos.jpg)
+
+**Intenções:** são 16. Só você sabe a sua, e é ela que decide se você vence no Ritual.
+
+![Algumas intenções](docs/intencoes.jpg)
+
 ## Fantasmas
 
 Quem morre continua na mesa. O fantasma rola o dado em um vivo: **ímpar** protege, **par** rouba 1 carta. Com 2 cartas ou 4 moedas, ele volta com 1 vida e 1 carta.
@@ -51,7 +69,7 @@ Quem dá o último golpe controla o próximo ataque dele.
 
 São 8, e cada partida sorteia um.
 
-![Os oito mapas](novo-mesa.jpg)
+![Os oito mapas](docs/mapas.jpg)
 
 ## Online
 
